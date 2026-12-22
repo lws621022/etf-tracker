@@ -1,79 +1,55 @@
 {
-  "updated_at": "2026-12-22T02:08:11+08:00",
+  "updated_at": "2026-12-23T00:04:27+08:00",
   "source": "TWSE 三大法人買賣超日報 T86",
-  "trade_date": "2026-12-21",
+  "trade_date": "2026-12-22",
   "unit": "shares",
   "buy": [
     {
-      "code": "2303",
-      "name": "聯電",
-      "buy_sell_shares": 27728678,
-      "buy_sell_lots": 27728.68,
-      "buy_shares": 31232678,
-      "sell_shares": 3504000
-    },
-    {
       "code": "6505",
       "name": "台塑化",
-      "buy_sell_shares": 25504695,
-      "buy_sell_lots": 25504.69,
-      "buy_shares": 26890995,
-      "sell_shares": 1386300
+      "buy_sell_shares": 26301422,
+      "buy_sell_lots": 26301.42,
+      "buy_shares": 26301422,
+      "sell_shares": 0
     },
     {
       "code": "3702",
       "name": "大聯大",
-      "buy_sell_shares": 16024000,
-      "buy_sell_lots": 16024.0,
-      "buy_shares": 16289000,
-      "sell_shares": 265000
+      "buy_sell_shares": 15943600,
+      "buy_sell_lots": 15943.6,
+      "buy_shares": 16328000,
+      "sell_shares": 384400
     },
     {
       "code": "2382",
       "name": "廣達",
-      "buy_sell_shares": 15910322,
-      "buy_sell_lots": 15910.32,
-      "buy_shares": 16021322,
-      "sell_shares": 111000
+      "buy_sell_shares": 15484809,
+      "buy_sell_lots": 15484.81,
+      "buy_shares": 15484809,
+      "sell_shares": 0
     },
     {
       "code": "3706",
       "name": "神達",
-      "buy_sell_shares": 14527000,
-      "buy_sell_lots": 14527.0,
-      "buy_shares": 14571000,
-      "sell_shares": 44000
+      "buy_sell_shares": 14869000,
+      "buy_sell_lots": 14869.0,
+      "buy_shares": 14869000,
+      "sell_shares": 0
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "buy_sell_shares": 13365044,
-      "buy_sell_lots": 13365.04,
-      "buy_shares": 13365781,
-      "sell_shares": 737
+      "code": "2303",
+      "name": "聯電",
+      "buy_sell_shares": 11120790,
+      "buy_sell_lots": 11120.79,
+      "buy_shares": 30383790,
+      "sell_shares": 19263000
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "buy_sell_shares": 10792803,
-      "buy_sell_lots": 10792.8,
-      "buy_shares": 10817803,
-      "sell_shares": 25000
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "buy_sell_shares": 10417793,
-      "buy_sell_lots": 10417.79,
-      "buy_shares": 12049793,
-      "sell_shares": 1632000
-    },
-    {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "buy_sell_shares": 10121000,
-      "buy_sell_lots": 10121.0,
-      "buy_shares": 10121000,
+      "buy_sell_shares": 10347519,
+      "buy_sell_lots": 10347.52,
+      "buy_shares": 10347519,
       "sell_shares": 0
     },
     {
@@ -85,83 +61,83 @@
       "sell_shares": 0
     },
     {
-      "code": "2882",
-      "name": "國泰金",
-      "buy_sell_shares": 9016301,
-      "buy_sell_lots": 9016.3,
-      "buy_shares": 10102301,
-      "sell_shares": 1086000
-    },
-    {
       "code": "2408",
       "name": "南亞科",
-      "buy_sell_shares": 7812409,
-      "buy_sell_lots": 7812.41,
-      "buy_shares": 8062409,
-      "sell_shares": 250000
+      "buy_sell_shares": 9305847,
+      "buy_sell_lots": 9305.85,
+      "buy_shares": 10035847,
+      "sell_shares": 730000
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "buy_sell_shares": 9302592,
+      "buy_sell_lots": 9302.59,
+      "buy_shares": 10175592,
+      "sell_shares": 873000
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "buy_sell_shares": 8840000,
+      "buy_sell_lots": 8840.0,
+      "buy_shares": 12058000,
+      "sell_shares": 3218000
     },
     {
       "code": "2301",
       "name": "光寶科",
-      "buy_sell_shares": 7277008,
-      "buy_sell_lots": 7277.01,
-      "buy_shares": 7277008,
+      "buy_sell_shares": 7753933,
+      "buy_sell_lots": 7753.93,
+      "buy_shares": 7753933,
       "sell_shares": 0
-    },
-    {
-      "code": "2451",
-      "name": "創見",
-      "buy_sell_shares": 7025000,
-      "buy_sell_lots": 7025.0,
-      "buy_shares": 7211000,
-      "sell_shares": 186000
     },
     {
       "code": "2851",
       "name": "中再保",
-      "buy_sell_shares": 5660000,
-      "buy_sell_lots": 5660.0,
-      "buy_shares": 5660000,
+      "buy_sell_shares": 5727000,
+      "buy_sell_lots": 5727.0,
+      "buy_shares": 5727000,
       "sell_shares": 0
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "buy_sell_shares": 5479000,
-      "buy_sell_lots": 5479.0,
-      "buy_shares": 5620000,
-      "sell_shares": 141000
     },
     {
       "code": "2449",
       "name": "京元電子",
-      "buy_sell_shares": 5439426,
-      "buy_sell_lots": 5439.43,
-      "buy_shares": 5472000,
-      "sell_shares": 32574
+      "buy_sell_shares": 5268250,
+      "buy_sell_lots": 5268.25,
+      "buy_shares": 5306000,
+      "sell_shares": 37750
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "buy_sell_shares": 4895963,
-      "buy_sell_lots": 4895.96,
-      "buy_shares": 5000963,
-      "sell_shares": 105000
+      "code": "2451",
+      "name": "創見",
+      "buy_sell_shares": 5158500,
+      "buy_sell_lots": 5158.5,
+      "buy_shares": 5211000,
+      "sell_shares": 52500
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "buy_sell_shares": 4752000,
+      "buy_sell_lots": 4752.0,
+      "buy_shares": 4752000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "buy_sell_shares": 4650000,
+      "buy_sell_lots": 4650.0,
+      "buy_shares": 5871000,
+      "sell_shares": 1221000
     },
     {
       "code": "1229",
       "name": "聯華",
-      "buy_sell_shares": 4492000,
-      "buy_sell_lots": 4492.0,
-      "buy_shares": 4496000,
-      "sell_shares": 4000
-    },
-    {
-      "code": "2501",
-      "name": "國建",
-      "buy_sell_shares": 4226000,
-      "buy_sell_lots": 4226.0,
-      "buy_shares": 4226000,
+      "buy_sell_shares": 4461000,
+      "buy_sell_lots": 4461.0,
+      "buy_shares": 4461000,
       "sell_shares": 0
     },
     {
@@ -173,280 +149,288 @@
       "sell_shares": 0
     },
     {
+      "code": "6669",
+      "name": "緯穎",
+      "buy_sell_shares": 3738925,
+      "buy_sell_lots": 3738.93,
+      "buy_shares": 3837925,
+      "sell_shares": 99000
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "buy_sell_shares": 3558000,
+      "buy_sell_lots": 3558.0,
+      "buy_shares": 3558000,
+      "sell_shares": 0
+    },
+    {
       "code": "2610",
       "name": "華航",
-      "buy_sell_shares": 3013000,
-      "buy_sell_lots": 3013.0,
-      "buy_shares": 3013000,
+      "buy_sell_shares": 3264000,
+      "buy_sell_lots": 3264.0,
+      "buy_shares": 3264000,
       "sell_shares": 0
     },
     {
       "code": "8926",
       "name": "台汽電",
-      "buy_sell_shares": 2979000,
-      "buy_sell_lots": 2979.0,
-      "buy_shares": 5362000,
-      "sell_shares": 2383000
+      "buy_sell_shares": 3247000,
+      "buy_sell_lots": 3247.0,
+      "buy_shares": 5360000,
+      "sell_shares": 2113000
     },
     {
-      "code": "2376",
-      "name": "技嘉",
-      "buy_sell_shares": 2961068,
-      "buy_sell_lots": 2961.07,
-      "buy_shares": 5844068,
-      "sell_shares": 2883000
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "buy_sell_shares": 2856000,
-      "buy_sell_lots": 2856.0,
-      "buy_shares": 2941000,
-      "sell_shares": 85000
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "buy_sell_shares": 2839370,
-      "buy_sell_lots": 2839.37,
-      "buy_shares": 4179370,
-      "sell_shares": 1340000
+      "code": "2027",
+      "name": "大成鋼",
+      "buy_sell_shares": 3237153,
+      "buy_sell_lots": 3237.15,
+      "buy_shares": 3960153,
+      "sell_shares": 723000
     },
     {
       "code": "2049",
       "name": "上銀",
-      "buy_sell_shares": 2735000,
-      "buy_sell_lots": 2735.0,
-      "buy_shares": 2736000,
-      "sell_shares": 1000
+      "buy_sell_shares": 3110170,
+      "buy_sell_lots": 3110.17,
+      "buy_shares": 3110170,
+      "sell_shares": 0
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "buy_sell_shares": 2380490,
-      "buy_sell_lots": 2380.49,
-      "buy_shares": 2503490,
-      "sell_shares": 123000
-    },
-    {
-      "code": "3005",
-      "name": "神基",
-      "buy_sell_shares": 2323000,
-      "buy_sell_lots": 2323.0,
-      "buy_shares": 2593000,
-      "sell_shares": 270000
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "buy_sell_shares": 2200000,
-      "buy_sell_lots": 2200.0,
-      "buy_shares": 2200000,
+      "code": "2501",
+      "name": "國建",
+      "buy_sell_shares": 2732000,
+      "buy_sell_lots": 2732.0,
+      "buy_shares": 2732000,
       "sell_shares": 0
     },
     {
       "code": "2609",
       "name": "陽明",
-      "buy_sell_shares": 2165000,
-      "buy_sell_lots": 2165.0,
-      "buy_shares": 2165000,
+      "buy_sell_shares": 2630289,
+      "buy_sell_lots": 2630.29,
+      "buy_shares": 2630289,
       "sell_shares": 0
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "buy_sell_shares": 1640500,
-      "buy_sell_lots": 1640.5,
-      "buy_shares": 3987500,
-      "sell_shares": 2347000
+      "code": "3005",
+      "name": "神基",
+      "buy_sell_shares": 2370000,
+      "buy_sell_lots": 2370.0,
+      "buy_shares": 2689000,
+      "sell_shares": 319000
     },
     {
-      "code": "2027",
-      "name": "大成鋼",
-      "buy_sell_shares": 1407000,
-      "buy_sell_lots": 1407.0,
-      "buy_shares": 4351000,
-      "sell_shares": 2944000
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "buy_sell_shares": 1300071,
-      "buy_sell_lots": 1300.07,
-      "buy_shares": 1452071,
-      "sell_shares": 152000
-    },
-    {
-      "code": "2393",
-      "name": "億光",
-      "buy_sell_shares": 1090000,
-      "buy_sell_lots": 1090.0,
-      "buy_shares": 1169000,
-      "sell_shares": 79000
-    },
-    {
-      "code": "2607",
-      "name": "榮運",
-      "buy_sell_shares": 1086000,
-      "buy_sell_lots": 1086.0,
-      "buy_shares": 1086000,
+      "code": "6213",
+      "name": "聯茂",
+      "buy_sell_shares": 2082000,
+      "buy_sell_lots": 2082.0,
+      "buy_shares": 2082000,
       "sell_shares": 0
     },
     {
-      "code": "6415",
-      "name": "矽力*-KY",
-      "buy_sell_shares": 1086000,
-      "buy_sell_lots": 1086.0,
-      "buy_shares": 1086000,
+      "code": "1802",
+      "name": "台玻",
+      "buy_sell_shares": 1909000,
+      "buy_sell_lots": 1909.0,
+      "buy_shares": 1909000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "buy_sell_shares": 1653713,
+      "buy_sell_lots": 1653.71,
+      "buy_shares": 3047713,
+      "sell_shares": 1394000
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "buy_sell_shares": 1620000,
+      "buy_sell_lots": 1620.0,
+      "buy_shares": 1620000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "buy_sell_shares": 1397000,
+      "buy_sell_lots": 1397.0,
+      "buy_shares": 1597000,
+      "sell_shares": 200000
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "buy_sell_shares": 1271000,
+      "buy_sell_lots": 1271.0,
+      "buy_shares": 1271000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2542",
+      "name": "興富發",
+      "buy_sell_shares": 1264900,
+      "buy_sell_lots": 1264.9,
+      "buy_shares": 1600000,
+      "sell_shares": 335100
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "buy_sell_shares": 1171069,
+      "buy_sell_lots": 1171.07,
+      "buy_shares": 1913869,
+      "sell_shares": 742800
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "buy_sell_shares": 976000,
+      "buy_sell_lots": 976.0,
+      "buy_shares": 976000,
       "sell_shares": 0
     },
     {
       "code": "2395",
       "name": "研華",
-      "buy_sell_shares": 976000,
-      "buy_sell_lots": 976.0,
-      "buy_shares": 1295000,
-      "sell_shares": 319000
+      "buy_sell_shares": 935375,
+      "buy_sell_lots": 935.38,
+      "buy_shares": 1346375,
+      "sell_shares": 411000
     },
     {
-      "code": "1519",
-      "name": "華城",
-      "buy_sell_shares": 795000,
-      "buy_sell_lots": 795.0,
-      "buy_shares": 810000,
-      "sell_shares": 15000
-    },
-    {
-      "code": "3596",
-      "name": "智易",
-      "buy_sell_shares": 770000,
-      "buy_sell_lots": 770.0,
-      "buy_shares": 770000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5269",
-      "name": "祥碩",
-      "buy_sell_shares": 738550,
-      "buy_sell_lots": 738.55,
-      "buy_shares": 760000,
-      "sell_shares": 21450
-    },
-    {
-      "code": "2377",
-      "name": "微星",
-      "buy_sell_shares": 678000,
-      "buy_sell_lots": 678.0,
-      "buy_shares": 897000,
-      "sell_shares": 219000
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
-      "buy_sell_shares": 628000,
-      "buy_sell_lots": 628.0,
-      "buy_shares": 628000,
+      "code": "6531",
+      "name": "愛普*",
+      "buy_sell_shares": 925000,
+      "buy_sell_lots": 925.0,
+      "buy_shares": 925000,
       "sell_shares": 0
     },
     {
       "code": "1319",
       "name": "東陽",
-      "buy_sell_shares": 623000,
-      "buy_sell_lots": 623.0,
-      "buy_shares": 662000,
-      "sell_shares": 39000
+      "buy_sell_shares": 865000,
+      "buy_sell_lots": 865.0,
+      "buy_shares": 900000,
+      "sell_shares": 35000
     },
     {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "buy_sell_shares": 600000,
-      "buy_sell_lots": 600.0,
-      "buy_shares": 600000,
+      "code": "6271",
+      "name": "同欣電",
+      "buy_sell_shares": 859000,
+      "buy_sell_lots": 859.0,
+      "buy_shares": 859000,
       "sell_shares": 0
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "buy_sell_shares": 583365,
-      "buy_sell_lots": 583.37,
-      "buy_shares": 586025,
-      "sell_shares": 2660
-    },
-    {
-      "code": "3010",
-      "name": "華立",
-      "buy_sell_shares": 565000,
-      "buy_sell_lots": 565.0,
-      "buy_shares": 565000,
+      "code": "2607",
+      "name": "榮運",
+      "buy_sell_shares": 800000,
+      "buy_sell_lots": 800.0,
+      "buy_shares": 800000,
       "sell_shares": 0
     },
     {
-      "code": "3533",
-      "name": "嘉澤",
-      "buy_sell_shares": 532748,
-      "buy_sell_lots": 532.75,
-      "buy_shares": 533000,
-      "sell_shares": 252
+      "code": "5269",
+      "name": "祥碩",
+      "buy_sell_shares": 788000,
+      "buy_sell_lots": 788.0,
+      "buy_shares": 788000,
+      "sell_shares": 0
     },
     {
       "code": "2597",
       "name": "潤弘",
-      "buy_sell_shares": 522000,
-      "buy_sell_lots": 522.0,
-      "buy_shares": 522000,
+      "buy_sell_shares": 664000,
+      "buy_sell_lots": 664.0,
+      "buy_shares": 664000,
       "sell_shares": 0
     },
     {
-      "code": "8112",
-      "name": "至上",
-      "buy_sell_shares": 511000,
-      "buy_sell_lots": 511.0,
-      "buy_shares": 511000,
+      "code": "2377",
+      "name": "微星",
+      "buy_sell_shares": 642000,
+      "buy_sell_lots": 642.0,
+      "buy_shares": 914000,
+      "sell_shares": 272000
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "buy_sell_shares": 617000,
+      "buy_sell_lots": 617.0,
+      "buy_shares": 673000,
+      "sell_shares": 56000
+    },
+    {
+      "code": "2393",
+      "name": "億光",
+      "buy_sell_shares": 602000,
+      "buy_sell_lots": 602.0,
+      "buy_shares": 660000,
+      "sell_shares": 58000
+    },
+    {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "buy_sell_shares": 560000,
+      "buy_sell_lots": 560.0,
+      "buy_shares": 560000,
+      "sell_shares": 0
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "buy_sell_shares": 535000,
+      "buy_sell_lots": 535.0,
+      "buy_shares": 535000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂",
+      "buy_sell_shares": 534000,
+      "buy_sell_lots": 534.0,
+      "buy_shares": 544000,
+      "sell_shares": 10000
+    },
+    {
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "buy_sell_shares": 500000,
+      "buy_sell_lots": 500.0,
+      "buy_shares": 500000,
+      "sell_shares": 0
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "buy_sell_shares": 437942,
+      "buy_sell_lots": 437.94,
+      "buy_shares": 437942,
       "sell_shares": 0
     },
     {
       "code": "2606",
       "name": "裕民",
-      "buy_sell_shares": 491000,
-      "buy_sell_lots": 491.0,
-      "buy_shares": 491000,
+      "buy_sell_shares": 434000,
+      "buy_sell_lots": 434.0,
+      "buy_shares": 434000,
       "sell_shares": 0
     },
     {
-      "code": "2355",
-      "name": "敬鵬",
-      "buy_sell_shares": 480000,
-      "buy_sell_lots": 480.0,
-      "buy_shares": 480000,
-      "sell_shares": 0
+      "code": "6526",
+      "name": "達發",
+      "buy_sell_shares": 421000,
+      "buy_sell_lots": 421.0,
+      "buy_shares": 556000,
+      "sell_shares": 135000
     },
     {
-      "code": "2855",
-      "name": "統一證",
-      "buy_sell_shares": 445000,
-      "buy_sell_lots": 445.0,
-      "buy_shares": 445000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "buy_sell_shares": 441000,
-      "buy_sell_lots": 441.0,
-      "buy_shares": 441000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "buy_sell_shares": 432161,
-      "buy_sell_lots": 432.16,
-      "buy_shares": 432161,
-      "sell_shares": 0
-    },
-    {
-      "code": "1210",
-      "name": "大成",
+      "code": "6214",
+      "name": "精誠",
       "buy_sell_shares": 402000,
       "buy_sell_lots": 402.0,
       "buy_shares": 402000,
@@ -455,185 +439,209 @@
     {
       "code": "00646",
       "name": "元大S&P500",
-      "buy_sell_shares": 390000,
-      "buy_sell_lots": 390.0,
-      "buy_shares": 390000,
+      "buy_sell_shares": 400000,
+      "buy_sell_lots": 400.0,
+      "buy_shares": 400000,
       "sell_shares": 0
     },
     {
-      "code": "1477",
-      "name": "聚陽",
-      "buy_sell_shares": 376000,
-      "buy_sell_lots": 376.0,
-      "buy_shares": 526000,
-      "sell_shares": 150000
+      "code": "2645",
+      "name": "長榮航太",
+      "buy_sell_shares": 398000,
+      "buy_sell_lots": 398.0,
+      "buy_shares": 550000,
+      "sell_shares": 152000
     },
     {
-      "code": "1232",
-      "name": "大統益",
-      "buy_sell_shares": 354000,
-      "buy_sell_lots": 354.0,
-      "buy_shares": 354000,
+      "code": "6415",
+      "name": "矽力*-KY",
+      "buy_sell_shares": 387000,
+      "buy_sell_lots": 387.0,
+      "buy_shares": 387000,
       "sell_shares": 0
     },
     {
-      "code": "2467",
-      "name": "志聖",
-      "buy_sell_shares": 312358,
-      "buy_sell_lots": 312.36,
-      "buy_shares": 313000,
-      "sell_shares": 642
-    },
-    {
-      "code": "3605",
-      "name": "宏致",
-      "buy_sell_shares": 310000,
-      "buy_sell_lots": 310.0,
-      "buy_shares": 310000,
+      "code": "2412",
+      "name": "中華電",
+      "buy_sell_shares": 369379,
+      "buy_sell_lots": 369.38,
+      "buy_shares": 369379,
       "sell_shares": 0
     },
     {
-      "code": "6531",
-      "name": "愛普*",
-      "buy_sell_shares": 286000,
-      "buy_sell_lots": 286.0,
-      "buy_shares": 287000,
+      "code": "3406",
+      "name": "玉晶光",
+      "buy_sell_shares": 363000,
+      "buy_sell_lots": 363.0,
+      "buy_shares": 628000,
+      "sell_shares": 265000
+    },
+    {
+      "code": "3010",
+      "name": "華立",
+      "buy_sell_shares": 348000,
+      "buy_sell_lots": 348.0,
+      "buy_shares": 348000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "buy_sell_shares": 343492,
+      "buy_sell_lots": 343.49,
+      "buy_shares": 385452,
+      "sell_shares": 41960
+    },
+    {
+      "code": "00680L",
+      "name": "元大美債20正2",
+      "buy_sell_shares": 330000,
+      "buy_sell_lots": 330.0,
+      "buy_shares": 330000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "buy_sell_shares": 323227,
+      "buy_sell_lots": 323.23,
+      "buy_shares": 324227,
       "sell_shares": 1000
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "buy_sell_shares": 245000,
-      "buy_sell_lots": 245.0,
-      "buy_shares": 245000,
+      "code": "3661",
+      "name": "世芯-KY",
+      "buy_sell_shares": 312000,
+      "buy_sell_lots": 312.0,
+      "buy_shares": 354000,
+      "sell_shares": 42000
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "buy_sell_shares": 300000,
+      "buy_sell_lots": 300.0,
+      "buy_shares": 300000,
       "sell_shares": 0
     },
     {
-      "code": "1795",
-      "name": "美時",
-      "buy_sell_shares": 227000,
-      "buy_sell_lots": 227.0,
-      "buy_shares": 227000,
+      "code": "1326",
+      "name": "台化",
+      "buy_sell_shares": 282000,
+      "buy_sell_lots": 282.0,
+      "buy_shares": 282000,
       "sell_shares": 0
     },
     {
-      "code": "8039",
-      "name": "台虹",
-      "buy_sell_shares": 179000,
-      "buy_sell_lots": 179.0,
-      "buy_shares": 201000,
-      "sell_shares": 22000
+      "code": "2355",
+      "name": "敬鵬",
+      "buy_sell_shares": 280000,
+      "buy_sell_lots": 280.0,
+      "buy_shares": 280000,
+      "sell_shares": 0
+    },
+    {
+      "code": "8112",
+      "name": "至上",
+      "buy_sell_shares": 260000,
+      "buy_sell_lots": 260.0,
+      "buy_shares": 260000,
+      "sell_shares": 0
     },
     {
       "code": "6139",
       "name": "亞翔",
-      "buy_sell_shares": 178400,
-      "buy_sell_lots": 178.4,
-      "buy_shares": 178400,
+      "buy_sell_shares": 215000,
+      "buy_sell_lots": 215.0,
+      "buy_shares": 215000,
+      "sell_shares": 0
+    },
+    {
+      "code": "1210",
+      "name": "大成",
+      "buy_sell_shares": 200000,
+      "buy_sell_lots": 200.0,
+      "buy_shares": 200000,
       "sell_shares": 0
     },
     {
       "code": "9939",
       "name": "宏全",
-      "buy_sell_shares": 175000,
-      "buy_sell_lots": 175.0,
-      "buy_shares": 175000,
+      "buy_sell_shares": 198000,
+      "buy_sell_lots": 198.0,
+      "buy_shares": 198000,
       "sell_shares": 0
     },
     {
-      "code": "0056",
-      "name": "元大高股息",
-      "buy_sell_shares": 175000,
-      "buy_sell_lots": 175.0,
-      "buy_shares": 175000,
+      "code": "1476",
+      "name": "儒鴻",
+      "buy_sell_shares": 183649,
+      "buy_sell_lots": 183.65,
+      "buy_shares": 183649,
       "sell_shares": 0
     },
     {
-      "code": "8464",
-      "name": "億豐",
+      "code": "7750",
+      "name": "新代",
       "buy_sell_shares": 173000,
       "buy_sell_lots": 173.0,
       "buy_shares": 173000,
       "sell_shares": 0
     },
     {
-      "code": "8996",
-      "name": "高力",
-      "buy_sell_shares": 171000,
-      "buy_sell_lots": 171.0,
-      "buy_shares": 171000,
+      "code": "1232",
+      "name": "大統益",
+      "buy_sell_shares": 166000,
+      "buy_sell_lots": 166.0,
+      "buy_shares": 166000,
       "sell_shares": 0
     },
     {
-      "code": "6472",
-      "name": "保瑞",
-      "buy_sell_shares": 134000,
-      "buy_sell_lots": 134.0,
-      "buy_shares": 134000,
+      "code": "8464",
+      "name": "億豐",
+      "buy_sell_shares": 158978,
+      "buy_sell_lots": 158.98,
+      "buy_shares": 158978,
       "sell_shares": 0
     },
     {
-      "code": "2360",
-      "name": "致茂",
-      "buy_sell_shares": 127417,
-      "buy_sell_lots": 127.42,
-      "buy_shares": 128417,
-      "sell_shares": 1000
-    },
-    {
-      "code": "1476",
-      "name": "儒鴻",
-      "buy_sell_shares": 119480,
-      "buy_sell_lots": 119.48,
-      "buy_shares": 120480,
-      "sell_shares": 1000
-    },
-    {
-      "code": "2337",
-      "name": "旺宏",
-      "buy_sell_shares": 109000,
-      "buy_sell_lots": 109.0,
-      "buy_shares": 109000,
+      "code": "0056",
+      "name": "元大高股息",
+      "buy_sell_shares": 152000,
+      "buy_sell_lots": 152.0,
+      "buy_shares": 152000,
       "sell_shares": 0
     },
     {
-      "code": "2207",
-      "name": "和泰車",
-      "buy_sell_shares": 105000,
-      "buy_sell_lots": 105.0,
-      "buy_shares": 105000,
+      "code": "2855",
+      "name": "統一證",
+      "buy_sell_shares": 151100,
+      "buy_sell_lots": 151.1,
+      "buy_shares": 200000,
+      "sell_shares": 48900
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "buy_sell_shares": 135000,
+      "buy_sell_lots": 135.0,
+      "buy_shares": 135000,
       "sell_shares": 0
     },
     {
-      "code": "7750",
-      "name": "新代",
-      "buy_sell_shares": 102000,
-      "buy_sell_lots": 102.0,
-      "buy_shares": 102000,
-      "sell_shares": 0
+      "code": "5871",
+      "name": "中租-KY",
+      "buy_sell_shares": 111000,
+      "buy_sell_lots": 111.0,
+      "buy_shares": 200000,
+      "sell_shares": 89000
     },
     {
-      "code": "2455",
-      "name": "全新",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 100000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2542",
-      "name": "興富發",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 960000,
-      "sell_shares": 860000
-    },
-    {
-      "code": "9941",
-      "name": "裕融",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 100000,
+      "code": "1795",
+      "name": "美時",
+      "buy_sell_shares": 108000,
+      "buy_sell_lots": 108.0,
+      "buy_shares": 108000,
       "sell_shares": 0
     },
     {
@@ -645,192 +653,136 @@
       "sell_shares": 0
     },
     {
-      "code": "6446",
-      "name": "藥華藥",
-      "buy_sell_shares": 88825,
-      "buy_sell_lots": 88.83,
-      "buy_shares": 88825,
+      "code": "2207",
+      "name": "和泰車",
+      "buy_sell_shares": 97106,
+      "buy_sell_lots": 97.11,
+      "buy_shares": 97106,
       "sell_shares": 0
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "buy_sell_shares": 87791,
-      "buy_sell_lots": 87.79,
-      "buy_shares": 1120791,
-      "sell_shares": 1033000
+      "code": "2441",
+      "name": "超豐",
+      "buy_sell_shares": 97000,
+      "buy_sell_lots": 97.0,
+      "buy_shares": 97000,
+      "sell_shares": 0
     },
     {
       "code": "5880",
       "name": "合庫金",
-      "buy_sell_shares": 79010,
-      "buy_sell_lots": 79.01,
-      "buy_shares": 79010,
+      "buy_sell_shares": 84262,
+      "buy_sell_lots": 84.26,
+      "buy_shares": 94262,
+      "sell_shares": 10000
+    },
+    {
+      "code": "6472",
+      "name": "保瑞",
+      "buy_sell_shares": 81000,
+      "buy_sell_lots": 81.0,
+      "buy_shares": 81000,
       "sell_shares": 0
     },
     {
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "buy_sell_shares": 70000,
-      "buy_sell_lots": 70.0,
-      "buy_shares": 70000,
+      "code": "8081",
+      "name": "致新",
+      "buy_sell_shares": 70300,
+      "buy_sell_lots": 70.3,
+      "buy_shares": 71000,
+      "sell_shares": 700
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "buy_sell_shares": 68000,
+      "buy_sell_lots": 68.0,
+      "buy_shares": 68000,
       "sell_shares": 0
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "buy_sell_shares": 66562,
-      "buy_sell_lots": 66.56,
-      "buy_shares": 66562,
+      "code": "2308",
+      "name": "台達電",
+      "buy_sell_shares": 65929,
+      "buy_sell_lots": 65.93,
+      "buy_shares": 73929,
+      "sell_shares": 8000
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "buy_sell_shares": 62318,
+      "buy_sell_lots": 62.32,
+      "buy_shares": 62318,
       "sell_shares": 0
     },
     {
-      "code": "6414",
-      "name": "樺漢",
-      "buy_sell_shares": 65000,
-      "buy_sell_lots": 65.0,
-      "buy_shares": 65000,
-      "sell_shares": 0
-    },
-    {
-      "code": "3532",
-      "name": "台勝科",
-      "buy_sell_shares": 64000,
-      "buy_sell_lots": 64.0,
-      "buy_shares": 64000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "buy_sell_shares": 62264,
-      "buy_sell_lots": 62.26,
-      "buy_shares": 62264,
-      "sell_shares": 0
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "buy_sell_shares": 62000,
-      "buy_sell_lots": 62.0,
-      "buy_shares": 98000,
-      "sell_shares": 36000
-    },
-    {
-      "code": "1590",
-      "name": "亞德客-KY",
-      "buy_sell_shares": 60636,
-      "buy_sell_lots": 60.64,
-      "buy_shares": 147200,
-      "sell_shares": 86564
-    },
-    {
-      "code": "6526",
-      "name": "達發",
+      "code": "6257",
+      "name": "矽格",
       "buy_sell_shares": 57000,
       "buy_sell_lots": 57.0,
       "buy_shares": 57000,
       "sell_shares": 0
     },
     {
-      "code": "3481",
-      "name": "群創",
-      "buy_sell_shares": 56984,
-      "buy_sell_lots": 56.98,
-      "buy_shares": 56984,
+      "code": "6691",
+      "name": "洋基工程",
+      "buy_sell_shares": 54000,
+      "buy_sell_lots": 54.0,
+      "buy_shares": 54000,
+      "sell_shares": 0
+    },
+    {
+      "code": "9941",
+      "name": "裕融",
+      "buy_sell_shares": 50000,
+      "buy_sell_lots": 50.0,
+      "buy_shares": 50000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "buy_sell_shares": 49000,
+      "buy_sell_lots": 49.0,
+      "buy_shares": 49000,
       "sell_shares": 0
     },
     {
       "code": "2347",
       "name": "聯強",
-      "buy_sell_shares": 56000,
-      "buy_sell_lots": 56.0,
-      "buy_shares": 1074000,
-      "sell_shares": 1018000
+      "buy_sell_shares": 43300,
+      "buy_sell_lots": 43.3,
+      "buy_shares": 1150000,
+      "sell_shares": 1106700
     },
     {
-      "code": "6691",
-      "name": "洋基工程",
-      "buy_sell_shares": 50300,
-      "buy_sell_lots": 50.3,
-      "buy_shares": 50300,
+      "code": "6782",
+      "name": "視陽",
+      "buy_sell_shares": 30000,
+      "buy_sell_lots": 30.0,
+      "buy_shares": 30000,
       "sell_shares": 0
     },
     {
-      "code": "6770",
-      "name": "力積電",
-      "buy_sell_shares": 45895,
-      "buy_sell_lots": 45.9,
-      "buy_shares": 45895,
-      "sell_shares": 0
-    },
-    {
-      "code": "2059",
-      "name": "川湖",
-      "buy_sell_shares": 35024,
-      "buy_sell_lots": 35.02,
-      "buy_shares": 61144,
-      "sell_shares": 26120
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "buy_sell_shares": 28042,
-      "buy_sell_lots": 28.04,
-      "buy_shares": 82227,
-      "sell_shares": 54185
-    },
-    {
-      "code": "3008",
-      "name": "大立光",
-      "buy_sell_shares": 27123,
-      "buy_sell_lots": 27.12,
-      "buy_shares": 38745,
-      "sell_shares": 11622
-    },
-    {
-      "code": "3030",
-      "name": "德律",
-      "buy_sell_shares": 26000,
-      "buy_sell_lots": 26.0,
+      "code": "2337",
+      "name": "旺宏",
+      "buy_sell_shares": 27000,
+      "buy_sell_lots": 27.0,
       "buy_shares": 27000,
-      "sell_shares": 1000
-    },
-    {
-      "code": "2834",
-      "name": "臺企銀",
-      "buy_sell_shares": 24000,
-      "buy_sell_lots": 24.0,
-      "buy_shares": 24000,
       "sell_shares": 0
     },
     {
-      "code": "2363",
-      "name": "矽統",
+      "code": "2637",
+      "name": "慧洋-KY",
       "buy_sell_shares": 23000,
       "buy_sell_lots": 23.0,
       "buy_shares": 23000,
       "sell_shares": 0
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "buy_sell_shares": 22000,
-      "buy_sell_lots": 22.0,
-      "buy_shares": 22000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8454",
-      "name": "富邦媒",
-      "buy_sell_shares": 21048,
-      "buy_sell_lots": 21.05,
-      "buy_shares": 21048,
-      "sell_shares": 0
-    },
-    {
-      "code": "8081",
-      "name": "致新",
+      "code": "8016",
+      "name": "矽創",
       "buy_sell_shares": 21000,
       "buy_sell_lots": 21.0,
       "buy_shares": 21000,
@@ -845,211 +797,187 @@
       "sell_shares": 0
     },
     {
-      "code": "4576",
-      "name": "大銀微系統",
-      "buy_sell_shares": 17000,
-      "buy_sell_lots": 17.0,
-      "buy_shares": 17000,
+      "code": "2812",
+      "name": "台中銀",
+      "buy_sell_shares": 15768,
+      "buy_sell_lots": 15.77,
+      "buy_shares": 15768,
       "sell_shares": 0
     },
     {
-      "code": "2388",
-      "name": "威盛",
-      "buy_sell_shares": 17000,
-      "buy_sell_lots": 17.0,
-      "buy_shares": 17000,
+      "code": "2834",
+      "name": "臺企銀",
+      "buy_sell_shares": 15680,
+      "buy_sell_lots": 15.68,
+      "buy_shares": 15680,
       "sell_shares": 0
     },
     {
-      "code": "3006",
-      "name": "晶豪科",
-      "buy_sell_shares": 16000,
-      "buy_sell_lots": 16.0,
-      "buy_shares": 16000,
+      "code": "2464",
+      "name": "盟立",
+      "buy_sell_shares": 11000,
+      "buy_sell_lots": 11.0,
+      "buy_shares": 11000,
       "sell_shares": 0
     },
     {
-      "code": "3035",
-      "name": "智原",
-      "buy_sell_shares": 13000,
-      "buy_sell_lots": 13.0,
-      "buy_shares": 13000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2838",
-      "name": "聯邦銀",
-      "buy_sell_shares": 12000,
-      "buy_sell_lots": 12.0,
-      "buy_shares": 12000,
+      "code": "2363",
+      "name": "矽統",
+      "buy_sell_shares": 7000,
+      "buy_sell_lots": 7.0,
+      "buy_shares": 7000,
       "sell_shares": 0
     },
     {
       "code": "2401",
       "name": "凌陽",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 5000,
       "sell_shares": 0
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 6000,
+      "sell_shares": 1000
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 6000,
+      "sell_shares": 1000
+    },
+    {
+      "code": "1504",
+      "name": "東元",
+      "buy_sell_shares": 4586,
+      "buy_sell_lots": 4.59,
+      "buy_shares": 4586,
+      "sell_shares": 0
+    },
+    {
+      "code": "2388",
+      "name": "威盛",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 4000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2467",
+      "name": "志聖",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 4000,
+      "sell_shares": 0
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 9000,
+      "sell_shares": 5000
     },
     {
       "code": "6005",
       "name": "群益證",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "buy_sell_shares": 3937,
+      "buy_sell_lots": 3.94,
+      "buy_shares": 3937,
       "sell_shares": 0
     },
     {
-      "code": "1101",
-      "name": "台泥",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "code": "2615",
+      "name": "萬海",
+      "buy_sell_shares": 3755,
+      "buy_sell_lots": 3.75,
+      "buy_shares": 117755,
+      "sell_shares": 114000
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
       "sell_shares": 0
     },
     {
       "code": "2436",
       "name": "偉詮電",
-      "buy_sell_shares": 10000,
-      "buy_sell_lots": 10.0,
-      "buy_shares": 10000,
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
       "sell_shares": 0
     },
     {
-      "code": "1605",
-      "name": "華新",
-      "buy_sell_shares": 8000,
-      "buy_sell_lots": 8.0,
-      "buy_shares": 8000,
+      "code": "6166",
+      "name": "凌華",
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 2000,
       "sell_shares": 0
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 3000,
+      "sell_shares": 1000
     },
     {
       "code": "6202",
       "name": "盛群",
-      "buy_sell_shares": 8000,
-      "buy_sell_lots": 8.0,
-      "buy_shares": 8000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2812",
-      "name": "台中銀",
-      "buy_sell_shares": 6000,
-      "buy_sell_lots": 6.0,
-      "buy_shares": 6000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5288",
-      "name": "豐祥-KY",
-      "buy_sell_shares": 5000,
-      "buy_sell_lots": 5.0,
-      "buy_shares": 5000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1907",
-      "name": "永豐餘",
-      "buy_sell_shares": 5000,
-      "buy_sell_lots": 5.0,
-      "buy_shares": 5000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2354",
-      "name": "鴻準",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2889",
-      "name": "國票金",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 2000,
       "sell_shares": 0
     },
     {
       "code": "2352",
       "name": "佳世達",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2634",
-      "name": "漢翔",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "code": "2328",
+      "name": "廣宇",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "1717",
-      "name": "長興",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "code": "5469",
+      "name": "瀚宇博",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2492",
-      "name": "華新科",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8150",
-      "name": "南茂",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5522",
-      "name": "遠雄",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8210",
-      "name": "勤誠",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2637",
-      "name": "慧洋-KY",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2206",
-      "name": "三陽工業",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
+      "code": "6579",
+      "name": "研揚",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
@@ -1061,382 +989,262 @@
       "sell_shares": 0
     },
     {
-      "code": "2329",
-      "name": "華泰",
+      "code": "2354",
+      "name": "鴻準",
       "buy_sell_shares": 1000,
       "buy_sell_lots": 1.0,
       "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2362",
-      "name": "藍天",
+      "code": "2498",
+      "name": "宏達電",
       "buy_sell_shares": 1000,
       "buy_sell_lots": 1.0,
       "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2421",
-      "name": "建準",
+      "code": "1582",
+      "name": "信錦",
       "buy_sell_shares": 1000,
       "buy_sell_lots": 1.0,
       "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2504",
-      "name": "國產",
+      "code": "4906",
+      "name": "正文",
       "buy_sell_shares": 1000,
       "buy_sell_lots": 1.0,
       "buy_shares": 1000,
       "sell_shares": 0
-    },
-    {
-      "code": "8131",
-      "name": "福懋科",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6789",
-      "name": "采鈺",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6257",
-      "name": "矽格",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 2000,
-      "sell_shares": 1000
-    },
-    {
-      "code": "6449",
-      "name": "鈺邦",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6115",
-      "name": "鎰勝",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8114",
-      "name": "振樺電",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1773",
-      "name": "勝一",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5515",
-      "name": "建國",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2493",
-      "name": "揚博",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "9917",
-      "name": "中保科",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "4585",
-      "name": "達明",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8163",
-      "name": "達方",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2374",
-      "name": "佳能",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6515",
-      "name": "穎崴",
-      "buy_sell_shares": 913,
-      "buy_sell_lots": 0.91,
-      "buy_shares": 1000,
-      "sell_shares": 87
     }
   ],
   "sell": [
     {
       "code": "2880",
       "name": "華南金",
-      "buy_sell_shares": -145481763,
-      "buy_sell_lots": -145481.76,
-      "buy_shares": 448237,
-      "sell_shares": 145930000
+      "buy_sell_shares": -143524467,
+      "buy_sell_lots": -143524.47,
+      "buy_shares": 335693,
+      "sell_shares": 143860160
     },
     {
       "code": "2891",
       "name": "中信金",
-      "buy_sell_shares": -127973162,
-      "buy_sell_lots": -127973.16,
-      "buy_shares": 14055838,
-      "sell_shares": 142029000
+      "buy_sell_shares": -142946475,
+      "buy_sell_lots": -142946.48,
+      "buy_shares": 4966575,
+      "sell_shares": 147913050
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "buy_sell_shares": -110023796,
-      "buy_sell_lots": -110023.8,
-      "buy_shares": 1227204,
-      "sell_shares": 111251000
+      "buy_sell_shares": -107450036,
+      "buy_sell_lots": -107450.04,
+      "buy_shares": 897360,
+      "sell_shares": 108347396
     },
     {
       "code": "2890",
       "name": "永豐金",
-      "buy_sell_shares": -42331446,
-      "buy_sell_lots": -42331.45,
-      "buy_shares": 2943554,
-      "sell_shares": 45275000
-    },
-    {
-      "code": "1303",
-      "name": "南亞",
-      "buy_sell_shares": -28485000,
-      "buy_sell_lots": -28485.0,
-      "buy_shares": 191000,
-      "sell_shares": 28676000
+      "buy_sell_shares": -38852499,
+      "buy_sell_lots": -38852.5,
+      "buy_shares": 3092501,
+      "sell_shares": 41945000
     },
     {
       "code": "2618",
       "name": "長榮航",
-      "buy_sell_shares": -24333000,
-      "buy_sell_lots": -24333.0,
-      "buy_shares": 7725000,
-      "sell_shares": 32058000
+      "buy_sell_shares": -29382150,
+      "buy_sell_lots": -29382.15,
+      "buy_shares": 892850,
+      "sell_shares": 30275000
     },
     {
-      "code": "2887",
-      "name": "台新新光金",
-      "buy_sell_shares": -17409826,
-      "buy_sell_lots": -17409.83,
-      "buy_shares": 8634174,
-      "sell_shares": 26044000
+      "code": "1303",
+      "name": "南亞",
+      "buy_sell_shares": -23736308,
+      "buy_sell_lots": -23736.31,
+      "buy_shares": 32692,
+      "sell_shares": 23769000
     },
     {
       "code": "2105",
       "name": "正新",
-      "buy_sell_shares": -14818000,
-      "buy_sell_lots": -14818.0,
-      "buy_shares": 15987000,
-      "sell_shares": 30805000
+      "buy_sell_shares": -23296401,
+      "buy_sell_lots": -23296.4,
+      "buy_shares": 7020599,
+      "sell_shares": 30317000
     },
     {
       "code": "2884",
       "name": "玉山金",
-      "buy_sell_shares": -13796565,
-      "buy_sell_lots": -13796.57,
-      "buy_shares": 536435,
-      "sell_shares": 14333000
+      "buy_sell_shares": -12933480,
+      "buy_sell_lots": -12933.48,
+      "buy_shares": 337520,
+      "sell_shares": 13271000
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "buy_sell_shares": -10788104,
+      "buy_sell_lots": -10788.1,
+      "buy_shares": 8972896,
+      "sell_shares": 19761000
     },
     {
       "code": "2845",
       "name": "遠東銀",
-      "buy_sell_shares": -13419000,
-      "buy_sell_lots": -13419.0,
-      "buy_shares": 3000,
-      "sell_shares": 13422000
-    },
-    {
-      "code": "2892",
-      "name": "第一金",
-      "buy_sell_shares": -10958467,
-      "buy_sell_lots": -10958.47,
-      "buy_shares": 999533,
-      "sell_shares": 11958000
+      "buy_sell_shares": -10738000,
+      "buy_sell_lots": -10738.0,
+      "buy_shares": 0,
+      "sell_shares": 10738000
     },
     {
       "code": "2801",
       "name": "彰銀",
-      "buy_sell_shares": -10462000,
-      "buy_sell_lots": -10462.0,
-      "buy_shares": 30000,
-      "sell_shares": 10492000
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "buy_sell_shares": -8688392,
-      "buy_sell_lots": -8688.39,
-      "buy_shares": 5716608,
-      "sell_shares": 14405000
-    },
-    {
-      "code": "2881",
-      "name": "富邦金",
-      "buy_sell_shares": -8495036,
-      "buy_sell_lots": -8495.04,
-      "buy_shares": 514964,
-      "sell_shares": 9010000
+      "buy_sell_shares": -8835200,
+      "buy_sell_lots": -8835.2,
+      "buy_shares": 28800,
+      "sell_shares": 8864000
     },
     {
       "code": "2883",
       "name": "凱基金",
-      "buy_sell_shares": -7293061,
-      "buy_sell_lots": -7293.06,
-      "buy_shares": 5512939,
-      "sell_shares": 12806000
+      "buy_sell_shares": -8584551,
+      "buy_sell_lots": -8584.55,
+      "buy_shares": 4653449,
+      "sell_shares": 13238000
     },
     {
-      "code": "1216",
-      "name": "統一",
-      "buy_sell_shares": -4793101,
-      "buy_sell_lots": -4793.1,
-      "buy_shares": 176899,
-      "sell_shares": 4970000
+      "code": "2881",
+      "name": "富邦金",
+      "buy_sell_shares": -7427469,
+      "buy_sell_lots": -7427.47,
+      "buy_shares": 730531,
+      "sell_shares": 8158000
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "buy_sell_shares": -6548000,
+      "buy_sell_lots": -6548.0,
+      "buy_shares": 6386000,
+      "sell_shares": 12934000
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "buy_sell_shares": -5070596,
+      "buy_sell_lots": -5070.6,
+      "buy_shares": 369404,
+      "sell_shares": 5440000
     },
     {
       "code": "4915",
       "name": "致伸",
-      "buy_sell_shares": -4529000,
-      "buy_sell_lots": -4529.0,
+      "buy_sell_shares": -4820000,
+      "buy_sell_lots": -4820.0,
       "buy_shares": 0,
-      "sell_shares": 4529000
+      "sell_shares": 4820000
     },
     {
       "code": "4763",
       "name": "材料*-KY",
-      "buy_sell_shares": -4082000,
-      "buy_sell_lots": -4082.0,
+      "buy_sell_shares": -4080000,
+      "buy_sell_lots": -4080.0,
       "buy_shares": 0,
-      "sell_shares": 4082000
+      "sell_shares": 4080000
     },
     {
-      "code": "3711",
-      "name": "日月光投控",
-      "buy_sell_shares": -3598331,
-      "buy_sell_lots": -3598.33,
-      "buy_shares": 844669,
-      "sell_shares": 4443000
-    },
-    {
-      "code": "2313",
-      "name": "華通",
-      "buy_sell_shares": -3467179,
-      "buy_sell_lots": -3467.18,
-      "buy_shares": 147821,
-      "sell_shares": 3615000
-    },
-    {
-      "code": "2633",
-      "name": "台灣高鐵",
-      "buy_sell_shares": -3336000,
-      "buy_sell_lots": -3336.0,
-      "buy_shares": 0,
-      "sell_shares": 3336000
-    },
-    {
-      "code": "3045",
-      "name": "台灣大",
-      "buy_sell_shares": -3258175,
-      "buy_sell_lots": -3258.18,
-      "buy_shares": 110825,
-      "sell_shares": 3369000
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "buy_sell_shares": -3257784,
-      "buy_sell_lots": -3257.78,
-      "buy_shares": 184216,
-      "sell_shares": 3442000
+      "code": "1216",
+      "name": "統一",
+      "buy_sell_shares": -3723262,
+      "buy_sell_lots": -3723.26,
+      "buy_shares": 123738,
+      "sell_shares": 3847000
     },
     {
       "code": "2903",
       "name": "遠百",
-      "buy_sell_shares": -3159000,
-      "buy_sell_lots": -3159.0,
+      "buy_sell_shares": -3152000,
+      "buy_sell_lots": -3152.0,
       "buy_shares": 0,
-      "sell_shares": 3159000
+      "sell_shares": 3152000
     },
     {
-      "code": "4904",
-      "name": "遠傳",
-      "buy_sell_shares": -3010369,
-      "buy_sell_lots": -3010.37,
-      "buy_shares": 12631,
-      "sell_shares": 3023000
+      "code": "3045",
+      "name": "台灣大",
+      "buy_sell_shares": -2931736,
+      "buy_sell_lots": -2931.74,
+      "buy_shares": 232264,
+      "sell_shares": 3164000
     },
     {
       "code": "5876",
       "name": "上海商銀",
-      "buy_sell_shares": -2914000,
-      "buy_sell_lots": -2914.0,
-      "buy_shares": 127000,
-      "sell_shares": 3041000
+      "buy_sell_shares": -2833000,
+      "buy_sell_lots": -2833.0,
+      "buy_shares": 404000,
+      "sell_shares": 3237000
     },
     {
-      "code": "2379",
-      "name": "瑞昱",
-      "buy_sell_shares": -2620000,
-      "buy_sell_lots": -2620.0,
-      "buy_shares": 672000,
-      "sell_shares": 3292000
+      "code": "3037",
+      "name": "欣興",
+      "buy_sell_shares": -2730000,
+      "buy_sell_lots": -2730.0,
+      "buy_shares": 98000,
+      "sell_shares": 2828000
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "buy_sell_shares": -2507709,
+      "buy_sell_lots": -2507.71,
+      "buy_shares": 12291,
+      "sell_shares": 2520000
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "buy_sell_shares": -2356380,
+      "buy_sell_lots": -2356.38,
+      "buy_shares": 1077620,
+      "sell_shares": 3434000
     },
     {
       "code": "2324",
       "name": "仁寶",
-      "buy_sell_shares": -1984483,
-      "buy_sell_lots": -1984.48,
-      "buy_shares": 50517,
-      "sell_shares": 2035000
+      "buy_sell_shares": -2279000,
+      "buy_sell_lots": -2279.0,
+      "buy_shares": 1000,
+      "sell_shares": 2280000
     },
     {
-      "code": "8021",
-      "name": "尖點",
-      "buy_sell_shares": -1534216,
-      "buy_sell_lots": -1534.22,
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "buy_sell_shares": -2251592,
+      "buy_sell_lots": -2251.59,
+      "buy_shares": 96408,
+      "sell_shares": 2348000
+    },
+    {
+      "code": "2633",
+      "name": "台灣高鐵",
+      "buy_sell_shares": -2202000,
+      "buy_sell_lots": -2202.0,
       "buy_shares": 0,
-      "sell_shares": 1534216
+      "sell_shares": 2202000
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "buy_sell_shares": -1547000,
+      "buy_sell_lots": -1547.0,
+      "buy_shares": 111000,
+      "sell_shares": 1658000
     },
     {
       "code": "6890",
@@ -1447,533 +1255,525 @@
       "sell_shares": 1470000
     },
     {
-      "code": "2603",
-      "name": "長榮",
-      "buy_sell_shares": -1402164,
-      "buy_sell_lots": -1402.16,
-      "buy_shares": 1005836,
-      "sell_shares": 2408000
-    },
-    {
-      "code": "2368",
-      "name": "金像電",
-      "buy_sell_shares": -1276978,
-      "buy_sell_lots": -1276.98,
-      "buy_shares": 2022,
-      "sell_shares": 1279000
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂",
-      "buy_sell_shares": -1265000,
-      "buy_sell_lots": -1265.0,
-      "buy_shares": 0,
-      "sell_shares": 1265000
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "buy_sell_shares": -1238326,
-      "buy_sell_lots": -1238.33,
-      "buy_shares": 185674,
-      "sell_shares": 1424000
-    },
-    {
-      "code": "2357",
-      "name": "華碩",
-      "buy_sell_shares": -1077175,
-      "buy_sell_lots": -1077.17,
-      "buy_shares": 157825,
-      "sell_shares": 1235000
-    },
-    {
-      "code": "2474",
-      "name": "可成",
-      "buy_sell_shares": -1048000,
-      "buy_sell_lots": -1048.0,
-      "buy_shares": 1000,
-      "sell_shares": 1049000
-    },
-    {
-      "code": "2211",
-      "name": "長榮鋼",
-      "buy_sell_shares": -1042000,
-      "buy_sell_lots": -1042.0,
-      "buy_shares": 1308000,
-      "sell_shares": 2350000
+      "code": "2345",
+      "name": "智邦",
+      "buy_sell_shares": -1454492,
+      "buy_sell_lots": -1454.49,
+      "buy_shares": 7508,
+      "sell_shares": 1462000
     },
     {
       "code": "1102",
       "name": "亞泥",
-      "buy_sell_shares": -996146,
-      "buy_sell_lots": -996.15,
-      "buy_shares": 30854,
-      "sell_shares": 1027000
+      "buy_sell_shares": -1321752,
+      "buy_sell_lots": -1321.75,
+      "buy_shares": 19248,
+      "sell_shares": 1341000
     },
     {
-      "code": "2015",
-      "name": "豐興",
-      "buy_sell_shares": -894000,
-      "buy_sell_lots": -894.0,
-      "buy_shares": 0,
-      "sell_shares": 894000
+      "code": "2211",
+      "name": "長榮鋼",
+      "buy_sell_shares": -1044000,
+      "buy_sell_lots": -1044.0,
+      "buy_shares": 1306000,
+      "sell_shares": 2350000
     },
     {
       "code": "2912",
       "name": "統一超",
-      "buy_sell_shares": -892000,
-      "buy_sell_lots": -892.0,
-      "buy_shares": 3000,
-      "sell_shares": 895000
-    },
-    {
-      "code": "6715",
-      "name": "嘉基",
-      "buy_sell_shares": -867000,
-      "buy_sell_lots": -867.0,
-      "buy_shares": 0,
-      "sell_shares": 867000
+      "buy_sell_shares": -899465,
+      "buy_sell_lots": -899.47,
+      "buy_shares": 2535,
+      "sell_shares": 902000
     },
     {
       "code": "6239",
       "name": "力成",
-      "buy_sell_shares": -788754,
-      "buy_sell_lots": -788.75,
-      "buy_shares": 5246,
-      "sell_shares": 794000
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "buy_sell_shares": -761346,
-      "buy_sell_lots": -761.35,
-      "buy_shares": 3654,
-      "sell_shares": 765000
-    },
-    {
-      "code": "2850",
-      "name": "新產",
-      "buy_sell_shares": -728000,
-      "buy_sell_lots": -728.0,
-      "buy_shares": 0,
-      "sell_shares": 728000
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "buy_sell_shares": -665523,
-      "buy_sell_lots": -665.52,
-      "buy_shares": 1477,
-      "sell_shares": 667000
-    },
-    {
-      "code": "2353",
-      "name": "宏碁",
-      "buy_sell_shares": -600696,
-      "buy_sell_lots": -600.7,
-      "buy_shares": 19304,
-      "sell_shares": 620000
-    },
-    {
-      "code": "9904",
-      "name": "寶成",
-      "buy_sell_shares": -569000,
-      "buy_sell_lots": -569.0,
+      "buy_sell_shares": -896000,
+      "buy_sell_lots": -896.0,
       "buy_shares": 1000,
-      "sell_shares": 570000
-    },
-    {
-      "code": "2458",
-      "name": "義隆",
-      "buy_sell_shares": -530000,
-      "buy_sell_lots": -530.0,
-      "buy_shares": 172000,
-      "sell_shares": 702000
+      "sell_shares": 897000
     },
     {
       "code": "3189",
       "name": "景碩",
-      "buy_sell_shares": -520000,
-      "buy_sell_lots": -520.0,
-      "buy_shares": 67000,
-      "sell_shares": 587000
+      "buy_sell_shares": -884000,
+      "buy_sell_lots": -884.0,
+      "buy_shares": 27000,
+      "sell_shares": 911000
     },
     {
-      "code": "00752",
-      "name": "中信中國50",
-      "buy_sell_shares": -500000,
-      "buy_sell_lots": -500.0,
-      "buy_shares": 0,
-      "sell_shares": 500000
+      "code": "2885",
+      "name": "元大金",
+      "buy_sell_shares": -878001,
+      "buy_sell_lots": -878.0,
+      "buy_shares": 1446999,
+      "sell_shares": 2325000
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "buy_sell_shares": -314347,
-      "buy_sell_lots": -314.35,
-      "buy_shares": 310653,
-      "sell_shares": 625000
+      "code": "9904",
+      "name": "寶成",
+      "buy_sell_shares": -856652,
+      "buy_sell_lots": -856.65,
+      "buy_shares": 24348,
+      "sell_shares": 881000
     },
     {
-      "code": "00878",
-      "name": "國泰永續高股息",
-      "buy_sell_shares": -300000,
-      "buy_sell_lots": -300.0,
-      "buy_shares": 0,
-      "sell_shares": 300000
+      "code": "2379",
+      "name": "瑞昱",
+      "buy_sell_shares": -812000,
+      "buy_sell_lots": -812.0,
+      "buy_shares": 2265000,
+      "sell_shares": 3077000
     },
     {
-      "code": "1215",
-      "name": "卜蜂",
-      "buy_sell_shares": -282000,
-      "buy_sell_lots": -282.0,
-      "buy_shares": 0,
-      "sell_shares": 282000
-    },
-    {
-      "code": "6805",
-      "name": "富世達",
-      "buy_sell_shares": -241200,
-      "buy_sell_lots": -241.2,
-      "buy_shares": 0,
-      "sell_shares": 241200
-    },
-    {
-      "code": "5434",
-      "name": "崇越",
-      "buy_sell_shares": -236000,
-      "buy_sell_lots": -236.0,
-      "buy_shares": 0,
-      "sell_shares": 236000
-    },
-    {
-      "code": "1503",
-      "name": "士電",
-      "buy_sell_shares": -207000,
-      "buy_sell_lots": -207.0,
+      "code": "2353",
+      "name": "宏碁",
+      "buy_sell_shares": -802000,
+      "buy_sell_lots": -802.0,
       "buy_shares": 1000,
-      "sell_shares": 208000
+      "sell_shares": 803000
     },
     {
-      "code": "3044",
-      "name": "健鼎",
-      "buy_sell_shares": -202000,
-      "buy_sell_lots": -202.0,
-      "buy_shares": 15000,
-      "sell_shares": 217000
-    },
-    {
-      "code": "1513",
-      "name": "中興電",
-      "buy_sell_shares": -188000,
-      "buy_sell_lots": -188.0,
-      "buy_shares": 1000,
-      "sell_shares": 189000
-    },
-    {
-      "code": "2385",
-      "name": "群光",
-      "buy_sell_shares": -157245,
-      "buy_sell_lots": -157.25,
-      "buy_shares": 133755,
-      "sell_shares": 291000
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "buy_sell_shares": -137599,
-      "buy_sell_lots": -137.6,
-      "buy_shares": 22401,
-      "sell_shares": 160000
-    },
-    {
-      "code": "3406",
-      "name": "玉晶光",
-      "buy_sell_shares": -136000,
-      "buy_sell_lots": -136.0,
-      "buy_shares": 234000,
-      "sell_shares": 370000
-    },
-    {
-      "code": "3034",
-      "name": "聯詠",
-      "buy_sell_shares": -130581,
-      "buy_sell_lots": -130.58,
-      "buy_shares": 155419,
-      "sell_shares": 286000
-    },
-    {
-      "code": "6442",
-      "name": "光聖",
-      "buy_sell_shares": -123000,
-      "buy_sell_lots": -123.0,
-      "buy_shares": 14000,
-      "sell_shares": 137000
-    },
-    {
-      "code": "3167",
-      "name": "大量",
-      "buy_sell_shares": -116000,
-      "buy_sell_lots": -116.0,
-      "buy_shares": 0,
-      "sell_shares": 116000
-    },
-    {
-      "code": "2645",
-      "name": "長榮航太",
-      "buy_sell_shares": -115000,
-      "buy_sell_lots": -115.0,
-      "buy_shares": 16000,
-      "sell_shares": 131000
+      "code": "2383",
+      "name": "台光電",
+      "buy_sell_shares": -749133,
+      "buy_sell_lots": -749.13,
+      "buy_shares": 6867,
+      "sell_shares": 756000
     },
     {
       "code": "4938",
       "name": "和碩",
-      "buy_sell_shares": -113000,
-      "buy_sell_lots": -113.0,
-      "buy_shares": 708000,
-      "sell_shares": 821000
+      "buy_sell_shares": -675000,
+      "buy_sell_lots": -675.0,
+      "buy_shares": 301000,
+      "sell_shares": 976000
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "buy_sell_shares": -107754,
-      "buy_sell_lots": -107.75,
-      "buy_shares": 240246,
-      "sell_shares": 348000
+      "code": "2015",
+      "name": "豐興",
+      "buy_sell_shares": -669000,
+      "buy_sell_lots": -669.0,
+      "buy_shares": 0,
+      "sell_shares": 669000
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "buy_sell_shares": -96712,
-      "buy_sell_lots": -96.71,
-      "buy_shares": 35288,
-      "sell_shares": 132000
+      "code": "2474",
+      "name": "可成",
+      "buy_sell_shares": -606000,
+      "buy_sell_lots": -606.0,
+      "buy_shares": 0,
+      "sell_shares": 606000
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "buy_sell_shares": -95137,
-      "buy_sell_lots": -95.14,
-      "buy_shares": 12046,
-      "sell_shares": 107183
+      "code": "8021",
+      "name": "尖點",
+      "buy_sell_shares": -601000,
+      "buy_sell_lots": -601.0,
+      "buy_shares": 899000,
+      "sell_shares": 1500000
+    },
+    {
+      "code": "2850",
+      "name": "新產",
+      "buy_sell_shares": -582000,
+      "buy_sell_lots": -582.0,
+      "buy_shares": 0,
+      "sell_shares": 582000
+    },
+    {
+      "code": "2458",
+      "name": "義隆",
+      "buy_sell_shares": -533000,
+      "buy_sell_lots": -533.0,
+      "buy_shares": 167000,
+      "sell_shares": 700000
+    },
+    {
+      "code": "6278",
+      "name": "台表科",
+      "buy_sell_shares": -484000,
+      "buy_sell_lots": -484.0,
+      "buy_shares": 16000,
+      "sell_shares": 500000
+    },
+    {
+      "code": "3167",
+      "name": "大量",
+      "buy_sell_shares": -450000,
+      "buy_sell_lots": -450.0,
+      "buy_shares": 0,
+      "sell_shares": 450000
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "buy_sell_shares": -436454,
+      "buy_sell_lots": -436.45,
+      "buy_shares": 301546,
+      "sell_shares": 738000
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "buy_sell_shares": -373303,
+      "buy_sell_lots": -373.3,
+      "buy_shares": 11697,
+      "sell_shares": 385000
+    },
+    {
+      "code": "6715",
+      "name": "嘉基",
+      "buy_sell_shares": -369000,
+      "buy_sell_lots": -369.0,
+      "buy_shares": 0,
+      "sell_shares": 369000
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "buy_sell_shares": -90426,
-      "buy_sell_lots": -90.43,
-      "buy_shares": 393574,
-      "sell_shares": 484000
+      "buy_sell_shares": -357700,
+      "buy_sell_lots": -357.7,
+      "buy_shares": 134300,
+      "sell_shares": 492000
+    },
+    {
+      "code": "8150",
+      "name": "南茂",
+      "buy_sell_shares": -336000,
+      "buy_sell_lots": -336.0,
+      "buy_shares": 0,
+      "sell_shares": 336000
+    },
+    {
+      "code": "7769",
+      "name": "鴻勁",
+      "buy_sell_shares": -333730,
+      "buy_sell_lots": -333.73,
+      "buy_shares": 12270,
+      "sell_shares": 346000
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "buy_sell_shares": -330087,
+      "buy_sell_lots": -330.09,
+      "buy_shares": 105113,
+      "sell_shares": 435200
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "buy_sell_shares": -307664,
+      "buy_sell_lots": -307.66,
+      "buy_shares": 11336,
+      "sell_shares": 319000
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "buy_sell_shares": -283000,
+      "buy_sell_lots": -283.0,
+      "buy_shares": 15000,
+      "sell_shares": 298000
+    },
+    {
+      "code": "5434",
+      "name": "崇越",
+      "buy_sell_shares": -248000,
+      "buy_sell_lots": -248.0,
+      "buy_shares": 0,
+      "sell_shares": 248000
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "buy_sell_shares": -245000,
+      "buy_sell_lots": -245.0,
+      "buy_shares": 0,
+      "sell_shares": 245000
+    },
+    {
+      "code": "3034",
+      "name": "聯詠",
+      "buy_sell_shares": -244300,
+      "buy_sell_lots": -244.3,
+      "buy_shares": 96000,
+      "sell_shares": 340300
+    },
+    {
+      "code": "1513",
+      "name": "中興電",
+      "buy_sell_shares": -214208,
+      "buy_sell_lots": -214.21,
+      "buy_shares": 2792,
+      "sell_shares": 217000
+    },
+    {
+      "code": "1503",
+      "name": "士電",
+      "buy_sell_shares": -206000,
+      "buy_sell_lots": -206.0,
+      "buy_shares": 0,
+      "sell_shares": 206000
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "buy_sell_shares": -189253,
+      "buy_sell_lots": -189.25,
+      "buy_shares": 1747,
+      "sell_shares": 191000
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "buy_sell_shares": -172000,
+      "buy_sell_lots": -172.0,
+      "buy_shares": 828000,
+      "sell_shares": 1000000
+    },
+    {
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "buy_sell_shares": -154000,
+      "buy_sell_lots": -154.0,
+      "buy_shares": 0,
+      "sell_shares": 154000
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "buy_sell_shares": -127760,
+      "buy_sell_lots": -127.76,
+      "buy_shares": 9240,
+      "sell_shares": 137000
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "buy_sell_shares": -113956,
+      "buy_sell_lots": -113.96,
+      "buy_shares": 42044,
+      "sell_shares": 156000
     },
     {
       "code": "6409",
       "name": "旭隼",
-      "buy_sell_shares": -82400,
-      "buy_sell_lots": -82.4,
+      "buy_sell_shares": -81000,
+      "buy_sell_lots": -81.0,
       "buy_shares": 0,
-      "sell_shares": 82400
+      "sell_shares": 81000
     },
     {
-      "code": "6757",
-      "name": "台灣虎航",
+      "code": "7795",
+      "name": "長廣",
       "buy_sell_shares": -80000,
       "buy_sell_lots": -80.0,
       "buy_shares": 0,
       "sell_shares": 80000
     },
     {
-      "code": "2383",
-      "name": "台光電",
-      "buy_sell_shares": -79200,
-      "buy_sell_lots": -79.2,
-      "buy_shares": 3800,
-      "sell_shares": 83000
+      "code": "4967",
+      "name": "十銓",
+      "buy_sell_shares": -79000,
+      "buy_sell_lots": -79.0,
+      "buy_shares": 0,
+      "sell_shares": 79000
     },
     {
-      "code": "1560",
-      "name": "中砂",
-      "buy_sell_shares": -60000,
-      "buy_sell_lots": -60.0,
-      "buy_shares": 9000,
-      "sell_shares": 69000
+      "code": "1736",
+      "name": "喬山",
+      "buy_sell_shares": -70000,
+      "buy_sell_lots": -70.0,
+      "buy_shares": 0,
+      "sell_shares": 70000
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "buy_sell_shares": -57700,
-      "buy_sell_lots": -57.7,
-      "buy_shares": 1300,
-      "sell_shares": 59000
-    },
-    {
-      "code": "4961",
-      "name": "天鈺",
-      "buy_sell_shares": -46000,
-      "buy_sell_lots": -46.0,
-      "buy_shares": 4000,
-      "sell_shares": 50000
-    },
-    {
-      "code": "3014",
-      "name": "聯陽",
-      "buy_sell_shares": -39000,
-      "buy_sell_lots": -39.0,
-      "buy_shares": 1000,
-      "sell_shares": 40000
+      "code": "1215",
+      "name": "卜蜂",
+      "buy_sell_shares": -69000,
+      "buy_sell_lots": -69.0,
+      "buy_shares": 88000,
+      "sell_shares": 157000
     },
     {
       "code": "6670",
       "name": "復盛應用",
-      "buy_sell_shares": -20000,
-      "buy_sell_lots": -20.0,
-      "buy_shares": 80000,
-      "sell_shares": 100000
+      "buy_sell_shares": -64000,
+      "buy_sell_lots": -64.0,
+      "buy_shares": 0,
+      "sell_shares": 64000
     },
     {
-      "code": "6278",
-      "name": "台表科",
-      "buy_sell_shares": -18000,
-      "buy_sell_lots": -18.0,
-      "buy_shares": 28000,
-      "sell_shares": 46000
+      "code": "4961",
+      "name": "天鈺",
+      "buy_sell_shares": -55000,
+      "buy_sell_lots": -55.0,
+      "buy_shares": 2000,
+      "sell_shares": 57000
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "buy_sell_shares": -39910,
+      "buy_sell_lots": -39.91,
+      "buy_shares": 9090,
+      "sell_shares": 49000
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "buy_sell_shares": -37000,
+      "buy_sell_lots": -37.0,
+      "buy_shares": 50000,
+      "sell_shares": 87000
+    },
+    {
+      "code": "6196",
+      "name": "帆宣",
+      "buy_sell_shares": -36000,
+      "buy_sell_lots": -36.0,
+      "buy_shares": 0,
+      "sell_shares": 36000
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "buy_sell_shares": -34500,
+      "buy_sell_lots": -34.5,
+      "buy_shares": 299000,
+      "sell_shares": 333500
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "buy_sell_shares": -29934,
+      "buy_sell_lots": -29.93,
+      "buy_shares": 10066,
+      "sell_shares": 40000
+    },
+    {
+      "code": "2360",
+      "name": "致茂",
+      "buy_sell_shares": -25901,
+      "buy_sell_lots": -25.9,
+      "buy_shares": 30099,
+      "sell_shares": 56000
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "buy_sell_shares": -25635,
+      "buy_sell_lots": -25.64,
+      "buy_shares": 3365,
+      "sell_shares": 29000
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "buy_sell_shares": -24540,
+      "buy_sell_lots": -24.54,
+      "buy_shares": 19460,
+      "sell_shares": 44000
+    },
+    {
+      "code": "3014",
+      "name": "聯陽",
+      "buy_sell_shares": -21300,
+      "buy_sell_lots": -21.3,
+      "buy_shares": 20000,
+      "sell_shares": 41300
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "buy_sell_shares": -11146,
+      "buy_sell_lots": -11.15,
+      "buy_shares": 82854,
+      "sell_shares": 94000
     },
     {
       "code": "7722",
       "name": "LINEPAY",
-      "buy_sell_shares": -16000,
-      "buy_sell_lots": -16.0,
+      "buy_sell_shares": -9000,
+      "buy_sell_lots": -9.0,
       "buy_shares": 0,
-      "sell_shares": 16000
+      "sell_shares": 9000
     },
     {
-      "code": "3023",
-      "name": "信邦",
-      "buy_sell_shares": -15000,
-      "buy_sell_lots": -15.0,
-      "buy_shares": 29000,
-      "sell_shares": 44000
+      "code": "2489",
+      "name": "瑞軒",
+      "buy_sell_shares": -5400,
+      "buy_sell_lots": -5.4,
+      "buy_shares": 0,
+      "sell_shares": 5400
     },
     {
-      "code": "7769",
-      "name": "鴻勁",
-      "buy_sell_shares": -7851,
-      "buy_sell_lots": -7.85,
-      "buy_shares": 12149,
-      "sell_shares": 20000
-    },
-    {
-      "code": "2498",
-      "name": "宏達電",
+      "code": "2634",
+      "name": "漢翔",
       "buy_sell_shares": -3000,
       "buy_sell_lots": -3.0,
       "buy_shares": 0,
       "sell_shares": 3000
     },
     {
-      "code": "2441",
-      "name": "超豐",
-      "buy_sell_shares": -3000,
-      "buy_sell_lots": -3.0,
-      "buy_shares": 92000,
-      "sell_shares": 95000
-    },
-    {
-      "code": "1504",
-      "name": "東元",
-      "buy_sell_shares": -2000,
-      "buy_sell_lots": -2.0,
-      "buy_shares": 2000,
-      "sell_shares": 4000
-    },
-    {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "buy_sell_shares": -936,
-      "buy_sell_lots": -0.94,
+      "code": "5222",
+      "name": "全訊",
+      "buy_sell_shares": -1000,
+      "buy_sell_lots": -1.0,
       "buy_shares": 0,
-      "sell_shares": 936
-    },
-    {
-      "code": "7610",
-      "name": "聯友金屬-創",
-      "buy_sell_shares": -705,
-      "buy_sell_lots": -0.7,
-      "buy_shares": 0,
-      "sell_shares": 705
+      "sell_shares": 1000
     }
   ],
   "all": [
     {
-      "code": "2303",
-      "name": "聯電",
-      "buy_sell_shares": 27728678,
-      "buy_sell_lots": 27728.68,
-      "buy_shares": 31232678,
-      "sell_shares": 3504000
-    },
-    {
       "code": "6505",
       "name": "台塑化",
-      "buy_sell_shares": 25504695,
-      "buy_sell_lots": 25504.69,
-      "buy_shares": 26890995,
-      "sell_shares": 1386300
+      "buy_sell_shares": 26301422,
+      "buy_sell_lots": 26301.42,
+      "buy_shares": 26301422,
+      "sell_shares": 0
     },
     {
       "code": "3702",
       "name": "大聯大",
-      "buy_sell_shares": 16024000,
-      "buy_sell_lots": 16024.0,
-      "buy_shares": 16289000,
-      "sell_shares": 265000
+      "buy_sell_shares": 15943600,
+      "buy_sell_lots": 15943.6,
+      "buy_shares": 16328000,
+      "sell_shares": 384400
     },
     {
       "code": "2382",
       "name": "廣達",
-      "buy_sell_shares": 15910322,
-      "buy_sell_lots": 15910.32,
-      "buy_shares": 16021322,
-      "sell_shares": 111000
+      "buy_sell_shares": 15484809,
+      "buy_sell_lots": 15484.81,
+      "buy_shares": 15484809,
+      "sell_shares": 0
     },
     {
       "code": "3706",
       "name": "神達",
-      "buy_sell_shares": 14527000,
-      "buy_sell_lots": 14527.0,
-      "buy_shares": 14571000,
-      "sell_shares": 44000
+      "buy_sell_shares": 14869000,
+      "buy_sell_lots": 14869.0,
+      "buy_shares": 14869000,
+      "sell_shares": 0
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "buy_sell_shares": 13365044,
-      "buy_sell_lots": 13365.04,
-      "buy_shares": 13365781,
-      "sell_shares": 737
+      "code": "2303",
+      "name": "聯電",
+      "buy_sell_shares": 11120790,
+      "buy_sell_lots": 11120.79,
+      "buy_shares": 30383790,
+      "sell_shares": 19263000
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "buy_sell_shares": 10792803,
-      "buy_sell_lots": 10792.8,
-      "buy_shares": 10817803,
-      "sell_shares": 25000
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "buy_sell_shares": 10417793,
-      "buy_sell_lots": 10417.79,
-      "buy_shares": 12049793,
-      "sell_shares": 1632000
-    },
-    {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "buy_sell_shares": 10121000,
-      "buy_sell_lots": 10121.0,
-      "buy_shares": 10121000,
+      "buy_sell_shares": 10347519,
+      "buy_sell_lots": 10347.52,
+      "buy_shares": 10347519,
       "sell_shares": 0
     },
     {
@@ -1985,83 +1785,83 @@
       "sell_shares": 0
     },
     {
-      "code": "2882",
-      "name": "國泰金",
-      "buy_sell_shares": 9016301,
-      "buy_sell_lots": 9016.3,
-      "buy_shares": 10102301,
-      "sell_shares": 1086000
-    },
-    {
       "code": "2408",
       "name": "南亞科",
-      "buy_sell_shares": 7812409,
-      "buy_sell_lots": 7812.41,
-      "buy_shares": 8062409,
-      "sell_shares": 250000
+      "buy_sell_shares": 9305847,
+      "buy_sell_lots": 9305.85,
+      "buy_shares": 10035847,
+      "sell_shares": 730000
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "buy_sell_shares": 9302592,
+      "buy_sell_lots": 9302.59,
+      "buy_shares": 10175592,
+      "sell_shares": 873000
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "buy_sell_shares": 8840000,
+      "buy_sell_lots": 8840.0,
+      "buy_shares": 12058000,
+      "sell_shares": 3218000
     },
     {
       "code": "2301",
       "name": "光寶科",
-      "buy_sell_shares": 7277008,
-      "buy_sell_lots": 7277.01,
-      "buy_shares": 7277008,
+      "buy_sell_shares": 7753933,
+      "buy_sell_lots": 7753.93,
+      "buy_shares": 7753933,
       "sell_shares": 0
-    },
-    {
-      "code": "2451",
-      "name": "創見",
-      "buy_sell_shares": 7025000,
-      "buy_sell_lots": 7025.0,
-      "buy_shares": 7211000,
-      "sell_shares": 186000
     },
     {
       "code": "2851",
       "name": "中再保",
-      "buy_sell_shares": 5660000,
-      "buy_sell_lots": 5660.0,
-      "buy_shares": 5660000,
+      "buy_sell_shares": 5727000,
+      "buy_sell_lots": 5727.0,
+      "buy_shares": 5727000,
       "sell_shares": 0
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "buy_sell_shares": 5479000,
-      "buy_sell_lots": 5479.0,
-      "buy_shares": 5620000,
-      "sell_shares": 141000
     },
     {
       "code": "2449",
       "name": "京元電子",
-      "buy_sell_shares": 5439426,
-      "buy_sell_lots": 5439.43,
-      "buy_shares": 5472000,
-      "sell_shares": 32574
+      "buy_sell_shares": 5268250,
+      "buy_sell_lots": 5268.25,
+      "buy_shares": 5306000,
+      "sell_shares": 37750
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "buy_sell_shares": 4895963,
-      "buy_sell_lots": 4895.96,
-      "buy_shares": 5000963,
-      "sell_shares": 105000
+      "code": "2451",
+      "name": "創見",
+      "buy_sell_shares": 5158500,
+      "buy_sell_lots": 5158.5,
+      "buy_shares": 5211000,
+      "sell_shares": 52500
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "buy_sell_shares": 4752000,
+      "buy_sell_lots": 4752.0,
+      "buy_shares": 4752000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "buy_sell_shares": 4650000,
+      "buy_sell_lots": 4650.0,
+      "buy_shares": 5871000,
+      "sell_shares": 1221000
     },
     {
       "code": "1229",
       "name": "聯華",
-      "buy_sell_shares": 4492000,
-      "buy_sell_lots": 4492.0,
-      "buy_shares": 4496000,
-      "sell_shares": 4000
-    },
-    {
-      "code": "2501",
-      "name": "國建",
-      "buy_sell_shares": 4226000,
-      "buy_sell_lots": 4226.0,
-      "buy_shares": 4226000,
+      "buy_sell_shares": 4461000,
+      "buy_sell_lots": 4461.0,
+      "buy_shares": 4461000,
       "sell_shares": 0
     },
     {
@@ -2073,280 +1873,288 @@
       "sell_shares": 0
     },
     {
+      "code": "6669",
+      "name": "緯穎",
+      "buy_sell_shares": 3738925,
+      "buy_sell_lots": 3738.93,
+      "buy_shares": 3837925,
+      "sell_shares": 99000
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "buy_sell_shares": 3558000,
+      "buy_sell_lots": 3558.0,
+      "buy_shares": 3558000,
+      "sell_shares": 0
+    },
+    {
       "code": "2610",
       "name": "華航",
-      "buy_sell_shares": 3013000,
-      "buy_sell_lots": 3013.0,
-      "buy_shares": 3013000,
+      "buy_sell_shares": 3264000,
+      "buy_sell_lots": 3264.0,
+      "buy_shares": 3264000,
       "sell_shares": 0
     },
     {
       "code": "8926",
       "name": "台汽電",
-      "buy_sell_shares": 2979000,
-      "buy_sell_lots": 2979.0,
-      "buy_shares": 5362000,
-      "sell_shares": 2383000
+      "buy_sell_shares": 3247000,
+      "buy_sell_lots": 3247.0,
+      "buy_shares": 5360000,
+      "sell_shares": 2113000
     },
     {
-      "code": "2376",
-      "name": "技嘉",
-      "buy_sell_shares": 2961068,
-      "buy_sell_lots": 2961.07,
-      "buy_shares": 5844068,
-      "sell_shares": 2883000
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "buy_sell_shares": 2856000,
-      "buy_sell_lots": 2856.0,
-      "buy_shares": 2941000,
-      "sell_shares": 85000
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "buy_sell_shares": 2839370,
-      "buy_sell_lots": 2839.37,
-      "buy_shares": 4179370,
-      "sell_shares": 1340000
+      "code": "2027",
+      "name": "大成鋼",
+      "buy_sell_shares": 3237153,
+      "buy_sell_lots": 3237.15,
+      "buy_shares": 3960153,
+      "sell_shares": 723000
     },
     {
       "code": "2049",
       "name": "上銀",
-      "buy_sell_shares": 2735000,
-      "buy_sell_lots": 2735.0,
-      "buy_shares": 2736000,
-      "sell_shares": 1000
+      "buy_sell_shares": 3110170,
+      "buy_sell_lots": 3110.17,
+      "buy_shares": 3110170,
+      "sell_shares": 0
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "buy_sell_shares": 2380490,
-      "buy_sell_lots": 2380.49,
-      "buy_shares": 2503490,
-      "sell_shares": 123000
-    },
-    {
-      "code": "3005",
-      "name": "神基",
-      "buy_sell_shares": 2323000,
-      "buy_sell_lots": 2323.0,
-      "buy_shares": 2593000,
-      "sell_shares": 270000
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "buy_sell_shares": 2200000,
-      "buy_sell_lots": 2200.0,
-      "buy_shares": 2200000,
+      "code": "2501",
+      "name": "國建",
+      "buy_sell_shares": 2732000,
+      "buy_sell_lots": 2732.0,
+      "buy_shares": 2732000,
       "sell_shares": 0
     },
     {
       "code": "2609",
       "name": "陽明",
-      "buy_sell_shares": 2165000,
-      "buy_sell_lots": 2165.0,
-      "buy_shares": 2165000,
+      "buy_sell_shares": 2630289,
+      "buy_sell_lots": 2630.29,
+      "buy_shares": 2630289,
       "sell_shares": 0
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "buy_sell_shares": 1640500,
-      "buy_sell_lots": 1640.5,
-      "buy_shares": 3987500,
-      "sell_shares": 2347000
+      "code": "3005",
+      "name": "神基",
+      "buy_sell_shares": 2370000,
+      "buy_sell_lots": 2370.0,
+      "buy_shares": 2689000,
+      "sell_shares": 319000
     },
     {
-      "code": "2027",
-      "name": "大成鋼",
-      "buy_sell_shares": 1407000,
-      "buy_sell_lots": 1407.0,
-      "buy_shares": 4351000,
-      "sell_shares": 2944000
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "buy_sell_shares": 1300071,
-      "buy_sell_lots": 1300.07,
-      "buy_shares": 1452071,
-      "sell_shares": 152000
-    },
-    {
-      "code": "2393",
-      "name": "億光",
-      "buy_sell_shares": 1090000,
-      "buy_sell_lots": 1090.0,
-      "buy_shares": 1169000,
-      "sell_shares": 79000
-    },
-    {
-      "code": "2607",
-      "name": "榮運",
-      "buy_sell_shares": 1086000,
-      "buy_sell_lots": 1086.0,
-      "buy_shares": 1086000,
+      "code": "6213",
+      "name": "聯茂",
+      "buy_sell_shares": 2082000,
+      "buy_sell_lots": 2082.0,
+      "buy_shares": 2082000,
       "sell_shares": 0
     },
     {
-      "code": "6415",
-      "name": "矽力*-KY",
-      "buy_sell_shares": 1086000,
-      "buy_sell_lots": 1086.0,
-      "buy_shares": 1086000,
+      "code": "1802",
+      "name": "台玻",
+      "buy_sell_shares": 1909000,
+      "buy_sell_lots": 1909.0,
+      "buy_shares": 1909000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "buy_sell_shares": 1653713,
+      "buy_sell_lots": 1653.71,
+      "buy_shares": 3047713,
+      "sell_shares": 1394000
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "buy_sell_shares": 1620000,
+      "buy_sell_lots": 1620.0,
+      "buy_shares": 1620000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "buy_sell_shares": 1397000,
+      "buy_sell_lots": 1397.0,
+      "buy_shares": 1597000,
+      "sell_shares": 200000
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "buy_sell_shares": 1271000,
+      "buy_sell_lots": 1271.0,
+      "buy_shares": 1271000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2542",
+      "name": "興富發",
+      "buy_sell_shares": 1264900,
+      "buy_sell_lots": 1264.9,
+      "buy_shares": 1600000,
+      "sell_shares": 335100
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "buy_sell_shares": 1171069,
+      "buy_sell_lots": 1171.07,
+      "buy_shares": 1913869,
+      "sell_shares": 742800
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "buy_sell_shares": 976000,
+      "buy_sell_lots": 976.0,
+      "buy_shares": 976000,
       "sell_shares": 0
     },
     {
       "code": "2395",
       "name": "研華",
-      "buy_sell_shares": 976000,
-      "buy_sell_lots": 976.0,
-      "buy_shares": 1295000,
-      "sell_shares": 319000
+      "buy_sell_shares": 935375,
+      "buy_sell_lots": 935.38,
+      "buy_shares": 1346375,
+      "sell_shares": 411000
     },
     {
-      "code": "1519",
-      "name": "華城",
-      "buy_sell_shares": 795000,
-      "buy_sell_lots": 795.0,
-      "buy_shares": 810000,
-      "sell_shares": 15000
-    },
-    {
-      "code": "3596",
-      "name": "智易",
-      "buy_sell_shares": 770000,
-      "buy_sell_lots": 770.0,
-      "buy_shares": 770000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5269",
-      "name": "祥碩",
-      "buy_sell_shares": 738550,
-      "buy_sell_lots": 738.55,
-      "buy_shares": 760000,
-      "sell_shares": 21450
-    },
-    {
-      "code": "2377",
-      "name": "微星",
-      "buy_sell_shares": 678000,
-      "buy_sell_lots": 678.0,
-      "buy_shares": 897000,
-      "sell_shares": 219000
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
-      "buy_sell_shares": 628000,
-      "buy_sell_lots": 628.0,
-      "buy_shares": 628000,
+      "code": "6531",
+      "name": "愛普*",
+      "buy_sell_shares": 925000,
+      "buy_sell_lots": 925.0,
+      "buy_shares": 925000,
       "sell_shares": 0
     },
     {
       "code": "1319",
       "name": "東陽",
-      "buy_sell_shares": 623000,
-      "buy_sell_lots": 623.0,
-      "buy_shares": 662000,
-      "sell_shares": 39000
+      "buy_sell_shares": 865000,
+      "buy_sell_lots": 865.0,
+      "buy_shares": 900000,
+      "sell_shares": 35000
     },
     {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "buy_sell_shares": 600000,
-      "buy_sell_lots": 600.0,
-      "buy_shares": 600000,
+      "code": "6271",
+      "name": "同欣電",
+      "buy_sell_shares": 859000,
+      "buy_sell_lots": 859.0,
+      "buy_shares": 859000,
       "sell_shares": 0
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "buy_sell_shares": 583365,
-      "buy_sell_lots": 583.37,
-      "buy_shares": 586025,
-      "sell_shares": 2660
-    },
-    {
-      "code": "3010",
-      "name": "華立",
-      "buy_sell_shares": 565000,
-      "buy_sell_lots": 565.0,
-      "buy_shares": 565000,
+      "code": "2607",
+      "name": "榮運",
+      "buy_sell_shares": 800000,
+      "buy_sell_lots": 800.0,
+      "buy_shares": 800000,
       "sell_shares": 0
     },
     {
-      "code": "3533",
-      "name": "嘉澤",
-      "buy_sell_shares": 532748,
-      "buy_sell_lots": 532.75,
-      "buy_shares": 533000,
-      "sell_shares": 252
+      "code": "5269",
+      "name": "祥碩",
+      "buy_sell_shares": 788000,
+      "buy_sell_lots": 788.0,
+      "buy_shares": 788000,
+      "sell_shares": 0
     },
     {
       "code": "2597",
       "name": "潤弘",
-      "buy_sell_shares": 522000,
-      "buy_sell_lots": 522.0,
-      "buy_shares": 522000,
+      "buy_sell_shares": 664000,
+      "buy_sell_lots": 664.0,
+      "buy_shares": 664000,
       "sell_shares": 0
     },
     {
-      "code": "8112",
-      "name": "至上",
-      "buy_sell_shares": 511000,
-      "buy_sell_lots": 511.0,
-      "buy_shares": 511000,
+      "code": "2377",
+      "name": "微星",
+      "buy_sell_shares": 642000,
+      "buy_sell_lots": 642.0,
+      "buy_shares": 914000,
+      "sell_shares": 272000
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "buy_sell_shares": 617000,
+      "buy_sell_lots": 617.0,
+      "buy_shares": 673000,
+      "sell_shares": 56000
+    },
+    {
+      "code": "2393",
+      "name": "億光",
+      "buy_sell_shares": 602000,
+      "buy_sell_lots": 602.0,
+      "buy_shares": 660000,
+      "sell_shares": 58000
+    },
+    {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "buy_sell_shares": 560000,
+      "buy_sell_lots": 560.0,
+      "buy_shares": 560000,
+      "sell_shares": 0
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "buy_sell_shares": 535000,
+      "buy_sell_lots": 535.0,
+      "buy_shares": 535000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂",
+      "buy_sell_shares": 534000,
+      "buy_sell_lots": 534.0,
+      "buy_shares": 544000,
+      "sell_shares": 10000
+    },
+    {
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "buy_sell_shares": 500000,
+      "buy_sell_lots": 500.0,
+      "buy_shares": 500000,
+      "sell_shares": 0
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "buy_sell_shares": 437942,
+      "buy_sell_lots": 437.94,
+      "buy_shares": 437942,
       "sell_shares": 0
     },
     {
       "code": "2606",
       "name": "裕民",
-      "buy_sell_shares": 491000,
-      "buy_sell_lots": 491.0,
-      "buy_shares": 491000,
+      "buy_sell_shares": 434000,
+      "buy_sell_lots": 434.0,
+      "buy_shares": 434000,
       "sell_shares": 0
     },
     {
-      "code": "2355",
-      "name": "敬鵬",
-      "buy_sell_shares": 480000,
-      "buy_sell_lots": 480.0,
-      "buy_shares": 480000,
-      "sell_shares": 0
+      "code": "6526",
+      "name": "達發",
+      "buy_sell_shares": 421000,
+      "buy_sell_lots": 421.0,
+      "buy_shares": 556000,
+      "sell_shares": 135000
     },
     {
-      "code": "2855",
-      "name": "統一證",
-      "buy_sell_shares": 445000,
-      "buy_sell_lots": 445.0,
-      "buy_shares": 445000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "buy_sell_shares": 441000,
-      "buy_sell_lots": 441.0,
-      "buy_shares": 441000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "buy_sell_shares": 432161,
-      "buy_sell_lots": 432.16,
-      "buy_shares": 432161,
-      "sell_shares": 0
-    },
-    {
-      "code": "1210",
-      "name": "大成",
+      "code": "6214",
+      "name": "精誠",
       "buy_sell_shares": 402000,
       "buy_sell_lots": 402.0,
       "buy_shares": 402000,
@@ -2355,185 +2163,209 @@
     {
       "code": "00646",
       "name": "元大S&P500",
-      "buy_sell_shares": 390000,
-      "buy_sell_lots": 390.0,
-      "buy_shares": 390000,
+      "buy_sell_shares": 400000,
+      "buy_sell_lots": 400.0,
+      "buy_shares": 400000,
       "sell_shares": 0
     },
     {
-      "code": "1477",
-      "name": "聚陽",
-      "buy_sell_shares": 376000,
-      "buy_sell_lots": 376.0,
-      "buy_shares": 526000,
-      "sell_shares": 150000
+      "code": "2645",
+      "name": "長榮航太",
+      "buy_sell_shares": 398000,
+      "buy_sell_lots": 398.0,
+      "buy_shares": 550000,
+      "sell_shares": 152000
     },
     {
-      "code": "1232",
-      "name": "大統益",
-      "buy_sell_shares": 354000,
-      "buy_sell_lots": 354.0,
-      "buy_shares": 354000,
+      "code": "6415",
+      "name": "矽力*-KY",
+      "buy_sell_shares": 387000,
+      "buy_sell_lots": 387.0,
+      "buy_shares": 387000,
       "sell_shares": 0
     },
     {
-      "code": "2467",
-      "name": "志聖",
-      "buy_sell_shares": 312358,
-      "buy_sell_lots": 312.36,
-      "buy_shares": 313000,
-      "sell_shares": 642
-    },
-    {
-      "code": "3605",
-      "name": "宏致",
-      "buy_sell_shares": 310000,
-      "buy_sell_lots": 310.0,
-      "buy_shares": 310000,
+      "code": "2412",
+      "name": "中華電",
+      "buy_sell_shares": 369379,
+      "buy_sell_lots": 369.38,
+      "buy_shares": 369379,
       "sell_shares": 0
     },
     {
-      "code": "6531",
-      "name": "愛普*",
-      "buy_sell_shares": 286000,
-      "buy_sell_lots": 286.0,
-      "buy_shares": 287000,
+      "code": "3406",
+      "name": "玉晶光",
+      "buy_sell_shares": 363000,
+      "buy_sell_lots": 363.0,
+      "buy_shares": 628000,
+      "sell_shares": 265000
+    },
+    {
+      "code": "3010",
+      "name": "華立",
+      "buy_sell_shares": 348000,
+      "buy_sell_lots": 348.0,
+      "buy_shares": 348000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "buy_sell_shares": 343492,
+      "buy_sell_lots": 343.49,
+      "buy_shares": 385452,
+      "sell_shares": 41960
+    },
+    {
+      "code": "00680L",
+      "name": "元大美債20正2",
+      "buy_sell_shares": 330000,
+      "buy_sell_lots": 330.0,
+      "buy_shares": 330000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "buy_sell_shares": 323227,
+      "buy_sell_lots": 323.23,
+      "buy_shares": 324227,
       "sell_shares": 1000
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "buy_sell_shares": 245000,
-      "buy_sell_lots": 245.0,
-      "buy_shares": 245000,
+      "code": "3661",
+      "name": "世芯-KY",
+      "buy_sell_shares": 312000,
+      "buy_sell_lots": 312.0,
+      "buy_shares": 354000,
+      "sell_shares": 42000
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "buy_sell_shares": 300000,
+      "buy_sell_lots": 300.0,
+      "buy_shares": 300000,
       "sell_shares": 0
     },
     {
-      "code": "1795",
-      "name": "美時",
-      "buy_sell_shares": 227000,
-      "buy_sell_lots": 227.0,
-      "buy_shares": 227000,
+      "code": "1326",
+      "name": "台化",
+      "buy_sell_shares": 282000,
+      "buy_sell_lots": 282.0,
+      "buy_shares": 282000,
       "sell_shares": 0
     },
     {
-      "code": "8039",
-      "name": "台虹",
-      "buy_sell_shares": 179000,
-      "buy_sell_lots": 179.0,
-      "buy_shares": 201000,
-      "sell_shares": 22000
+      "code": "2355",
+      "name": "敬鵬",
+      "buy_sell_shares": 280000,
+      "buy_sell_lots": 280.0,
+      "buy_shares": 280000,
+      "sell_shares": 0
+    },
+    {
+      "code": "8112",
+      "name": "至上",
+      "buy_sell_shares": 260000,
+      "buy_sell_lots": 260.0,
+      "buy_shares": 260000,
+      "sell_shares": 0
     },
     {
       "code": "6139",
       "name": "亞翔",
-      "buy_sell_shares": 178400,
-      "buy_sell_lots": 178.4,
-      "buy_shares": 178400,
+      "buy_sell_shares": 215000,
+      "buy_sell_lots": 215.0,
+      "buy_shares": 215000,
+      "sell_shares": 0
+    },
+    {
+      "code": "1210",
+      "name": "大成",
+      "buy_sell_shares": 200000,
+      "buy_sell_lots": 200.0,
+      "buy_shares": 200000,
       "sell_shares": 0
     },
     {
       "code": "9939",
       "name": "宏全",
-      "buy_sell_shares": 175000,
-      "buy_sell_lots": 175.0,
-      "buy_shares": 175000,
+      "buy_sell_shares": 198000,
+      "buy_sell_lots": 198.0,
+      "buy_shares": 198000,
       "sell_shares": 0
     },
     {
-      "code": "0056",
-      "name": "元大高股息",
-      "buy_sell_shares": 175000,
-      "buy_sell_lots": 175.0,
-      "buy_shares": 175000,
+      "code": "1476",
+      "name": "儒鴻",
+      "buy_sell_shares": 183649,
+      "buy_sell_lots": 183.65,
+      "buy_shares": 183649,
       "sell_shares": 0
     },
     {
-      "code": "8464",
-      "name": "億豐",
+      "code": "7750",
+      "name": "新代",
       "buy_sell_shares": 173000,
       "buy_sell_lots": 173.0,
       "buy_shares": 173000,
       "sell_shares": 0
     },
     {
-      "code": "8996",
-      "name": "高力",
-      "buy_sell_shares": 171000,
-      "buy_sell_lots": 171.0,
-      "buy_shares": 171000,
+      "code": "1232",
+      "name": "大統益",
+      "buy_sell_shares": 166000,
+      "buy_sell_lots": 166.0,
+      "buy_shares": 166000,
       "sell_shares": 0
     },
     {
-      "code": "6472",
-      "name": "保瑞",
-      "buy_sell_shares": 134000,
-      "buy_sell_lots": 134.0,
-      "buy_shares": 134000,
+      "code": "8464",
+      "name": "億豐",
+      "buy_sell_shares": 158978,
+      "buy_sell_lots": 158.98,
+      "buy_shares": 158978,
       "sell_shares": 0
     },
     {
-      "code": "2360",
-      "name": "致茂",
-      "buy_sell_shares": 127417,
-      "buy_sell_lots": 127.42,
-      "buy_shares": 128417,
-      "sell_shares": 1000
-    },
-    {
-      "code": "1476",
-      "name": "儒鴻",
-      "buy_sell_shares": 119480,
-      "buy_sell_lots": 119.48,
-      "buy_shares": 120480,
-      "sell_shares": 1000
-    },
-    {
-      "code": "2337",
-      "name": "旺宏",
-      "buy_sell_shares": 109000,
-      "buy_sell_lots": 109.0,
-      "buy_shares": 109000,
+      "code": "0056",
+      "name": "元大高股息",
+      "buy_sell_shares": 152000,
+      "buy_sell_lots": 152.0,
+      "buy_shares": 152000,
       "sell_shares": 0
     },
     {
-      "code": "2207",
-      "name": "和泰車",
-      "buy_sell_shares": 105000,
-      "buy_sell_lots": 105.0,
-      "buy_shares": 105000,
+      "code": "2855",
+      "name": "統一證",
+      "buy_sell_shares": 151100,
+      "buy_sell_lots": 151.1,
+      "buy_shares": 200000,
+      "sell_shares": 48900
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "buy_sell_shares": 135000,
+      "buy_sell_lots": 135.0,
+      "buy_shares": 135000,
       "sell_shares": 0
     },
     {
-      "code": "7750",
-      "name": "新代",
-      "buy_sell_shares": 102000,
-      "buy_sell_lots": 102.0,
-      "buy_shares": 102000,
-      "sell_shares": 0
+      "code": "5871",
+      "name": "中租-KY",
+      "buy_sell_shares": 111000,
+      "buy_sell_lots": 111.0,
+      "buy_shares": 200000,
+      "sell_shares": 89000
     },
     {
-      "code": "2455",
-      "name": "全新",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 100000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2542",
-      "name": "興富發",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 960000,
-      "sell_shares": 860000
-    },
-    {
-      "code": "9941",
-      "name": "裕融",
-      "buy_sell_shares": 100000,
-      "buy_sell_lots": 100.0,
-      "buy_shares": 100000,
+      "code": "1795",
+      "name": "美時",
+      "buy_sell_shares": 108000,
+      "buy_sell_lots": 108.0,
+      "buy_shares": 108000,
       "sell_shares": 0
     },
     {
@@ -2545,192 +2377,136 @@
       "sell_shares": 0
     },
     {
-      "code": "6446",
-      "name": "藥華藥",
-      "buy_sell_shares": 88825,
-      "buy_sell_lots": 88.83,
-      "buy_shares": 88825,
+      "code": "2207",
+      "name": "和泰車",
+      "buy_sell_shares": 97106,
+      "buy_sell_lots": 97.11,
+      "buy_shares": 97106,
       "sell_shares": 0
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "buy_sell_shares": 87791,
-      "buy_sell_lots": 87.79,
-      "buy_shares": 1120791,
-      "sell_shares": 1033000
+      "code": "2441",
+      "name": "超豐",
+      "buy_sell_shares": 97000,
+      "buy_sell_lots": 97.0,
+      "buy_shares": 97000,
+      "sell_shares": 0
     },
     {
       "code": "5880",
       "name": "合庫金",
-      "buy_sell_shares": 79010,
-      "buy_sell_lots": 79.01,
-      "buy_shares": 79010,
+      "buy_sell_shares": 84262,
+      "buy_sell_lots": 84.26,
+      "buy_shares": 94262,
+      "sell_shares": 10000
+    },
+    {
+      "code": "6472",
+      "name": "保瑞",
+      "buy_sell_shares": 81000,
+      "buy_sell_lots": 81.0,
+      "buy_shares": 81000,
       "sell_shares": 0
     },
     {
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "buy_sell_shares": 70000,
-      "buy_sell_lots": 70.0,
-      "buy_shares": 70000,
+      "code": "8081",
+      "name": "致新",
+      "buy_sell_shares": 70300,
+      "buy_sell_lots": 70.3,
+      "buy_shares": 71000,
+      "sell_shares": 700
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "buy_sell_shares": 68000,
+      "buy_sell_lots": 68.0,
+      "buy_shares": 68000,
       "sell_shares": 0
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "buy_sell_shares": 66562,
-      "buy_sell_lots": 66.56,
-      "buy_shares": 66562,
+      "code": "2308",
+      "name": "台達電",
+      "buy_sell_shares": 65929,
+      "buy_sell_lots": 65.93,
+      "buy_shares": 73929,
+      "sell_shares": 8000
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "buy_sell_shares": 62318,
+      "buy_sell_lots": 62.32,
+      "buy_shares": 62318,
       "sell_shares": 0
     },
     {
-      "code": "6414",
-      "name": "樺漢",
-      "buy_sell_shares": 65000,
-      "buy_sell_lots": 65.0,
-      "buy_shares": 65000,
-      "sell_shares": 0
-    },
-    {
-      "code": "3532",
-      "name": "台勝科",
-      "buy_sell_shares": 64000,
-      "buy_sell_lots": 64.0,
-      "buy_shares": 64000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "buy_sell_shares": 62264,
-      "buy_sell_lots": 62.26,
-      "buy_shares": 62264,
-      "sell_shares": 0
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "buy_sell_shares": 62000,
-      "buy_sell_lots": 62.0,
-      "buy_shares": 98000,
-      "sell_shares": 36000
-    },
-    {
-      "code": "1590",
-      "name": "亞德客-KY",
-      "buy_sell_shares": 60636,
-      "buy_sell_lots": 60.64,
-      "buy_shares": 147200,
-      "sell_shares": 86564
-    },
-    {
-      "code": "6526",
-      "name": "達發",
+      "code": "6257",
+      "name": "矽格",
       "buy_sell_shares": 57000,
       "buy_sell_lots": 57.0,
       "buy_shares": 57000,
       "sell_shares": 0
     },
     {
-      "code": "3481",
-      "name": "群創",
-      "buy_sell_shares": 56984,
-      "buy_sell_lots": 56.98,
-      "buy_shares": 56984,
+      "code": "6691",
+      "name": "洋基工程",
+      "buy_sell_shares": 54000,
+      "buy_sell_lots": 54.0,
+      "buy_shares": 54000,
+      "sell_shares": 0
+    },
+    {
+      "code": "9941",
+      "name": "裕融",
+      "buy_sell_shares": 50000,
+      "buy_sell_lots": 50.0,
+      "buy_shares": 50000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "buy_sell_shares": 49000,
+      "buy_sell_lots": 49.0,
+      "buy_shares": 49000,
       "sell_shares": 0
     },
     {
       "code": "2347",
       "name": "聯強",
-      "buy_sell_shares": 56000,
-      "buy_sell_lots": 56.0,
-      "buy_shares": 1074000,
-      "sell_shares": 1018000
+      "buy_sell_shares": 43300,
+      "buy_sell_lots": 43.3,
+      "buy_shares": 1150000,
+      "sell_shares": 1106700
     },
     {
-      "code": "6691",
-      "name": "洋基工程",
-      "buy_sell_shares": 50300,
-      "buy_sell_lots": 50.3,
-      "buy_shares": 50300,
+      "code": "6782",
+      "name": "視陽",
+      "buy_sell_shares": 30000,
+      "buy_sell_lots": 30.0,
+      "buy_shares": 30000,
       "sell_shares": 0
     },
     {
-      "code": "6770",
-      "name": "力積電",
-      "buy_sell_shares": 45895,
-      "buy_sell_lots": 45.9,
-      "buy_shares": 45895,
-      "sell_shares": 0
-    },
-    {
-      "code": "2059",
-      "name": "川湖",
-      "buy_sell_shares": 35024,
-      "buy_sell_lots": 35.02,
-      "buy_shares": 61144,
-      "sell_shares": 26120
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "buy_sell_shares": 28042,
-      "buy_sell_lots": 28.04,
-      "buy_shares": 82227,
-      "sell_shares": 54185
-    },
-    {
-      "code": "3008",
-      "name": "大立光",
-      "buy_sell_shares": 27123,
-      "buy_sell_lots": 27.12,
-      "buy_shares": 38745,
-      "sell_shares": 11622
-    },
-    {
-      "code": "3030",
-      "name": "德律",
-      "buy_sell_shares": 26000,
-      "buy_sell_lots": 26.0,
+      "code": "2337",
+      "name": "旺宏",
+      "buy_sell_shares": 27000,
+      "buy_sell_lots": 27.0,
       "buy_shares": 27000,
-      "sell_shares": 1000
-    },
-    {
-      "code": "2834",
-      "name": "臺企銀",
-      "buy_sell_shares": 24000,
-      "buy_sell_lots": 24.0,
-      "buy_shares": 24000,
       "sell_shares": 0
     },
     {
-      "code": "2363",
-      "name": "矽統",
+      "code": "2637",
+      "name": "慧洋-KY",
       "buy_sell_shares": 23000,
       "buy_sell_lots": 23.0,
       "buy_shares": 23000,
       "sell_shares": 0
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "buy_sell_shares": 22000,
-      "buy_sell_lots": 22.0,
-      "buy_shares": 22000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8454",
-      "name": "富邦媒",
-      "buy_sell_shares": 21048,
-      "buy_sell_lots": 21.05,
-      "buy_shares": 21048,
-      "sell_shares": 0
-    },
-    {
-      "code": "8081",
-      "name": "致新",
+      "code": "8016",
+      "name": "矽創",
       "buy_sell_shares": 21000,
       "buy_sell_lots": 21.0,
       "buy_shares": 21000,
@@ -2745,211 +2521,187 @@
       "sell_shares": 0
     },
     {
-      "code": "4576",
-      "name": "大銀微系統",
-      "buy_sell_shares": 17000,
-      "buy_sell_lots": 17.0,
-      "buy_shares": 17000,
+      "code": "2812",
+      "name": "台中銀",
+      "buy_sell_shares": 15768,
+      "buy_sell_lots": 15.77,
+      "buy_shares": 15768,
       "sell_shares": 0
     },
     {
-      "code": "2388",
-      "name": "威盛",
-      "buy_sell_shares": 17000,
-      "buy_sell_lots": 17.0,
-      "buy_shares": 17000,
+      "code": "2834",
+      "name": "臺企銀",
+      "buy_sell_shares": 15680,
+      "buy_sell_lots": 15.68,
+      "buy_shares": 15680,
       "sell_shares": 0
     },
     {
-      "code": "3006",
-      "name": "晶豪科",
-      "buy_sell_shares": 16000,
-      "buy_sell_lots": 16.0,
-      "buy_shares": 16000,
+      "code": "2464",
+      "name": "盟立",
+      "buy_sell_shares": 11000,
+      "buy_sell_lots": 11.0,
+      "buy_shares": 11000,
       "sell_shares": 0
     },
     {
-      "code": "3035",
-      "name": "智原",
-      "buy_sell_shares": 13000,
-      "buy_sell_lots": 13.0,
-      "buy_shares": 13000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2838",
-      "name": "聯邦銀",
-      "buy_sell_shares": 12000,
-      "buy_sell_lots": 12.0,
-      "buy_shares": 12000,
+      "code": "2363",
+      "name": "矽統",
+      "buy_sell_shares": 7000,
+      "buy_sell_lots": 7.0,
+      "buy_shares": 7000,
       "sell_shares": 0
     },
     {
       "code": "2401",
       "name": "凌陽",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 5000,
       "sell_shares": 0
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 6000,
+      "sell_shares": 1000
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "buy_sell_shares": 5000,
+      "buy_sell_lots": 5.0,
+      "buy_shares": 6000,
+      "sell_shares": 1000
+    },
+    {
+      "code": "1504",
+      "name": "東元",
+      "buy_sell_shares": 4586,
+      "buy_sell_lots": 4.59,
+      "buy_shares": 4586,
+      "sell_shares": 0
+    },
+    {
+      "code": "2388",
+      "name": "威盛",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 4000,
+      "sell_shares": 0
+    },
+    {
+      "code": "2467",
+      "name": "志聖",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 4000,
+      "sell_shares": 0
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "buy_sell_shares": 4000,
+      "buy_sell_lots": 4.0,
+      "buy_shares": 9000,
+      "sell_shares": 5000
     },
     {
       "code": "6005",
       "name": "群益證",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "buy_sell_shares": 3937,
+      "buy_sell_lots": 3.94,
+      "buy_shares": 3937,
       "sell_shares": 0
     },
     {
-      "code": "1101",
-      "name": "台泥",
-      "buy_sell_shares": 11000,
-      "buy_sell_lots": 11.0,
-      "buy_shares": 11000,
+      "code": "2615",
+      "name": "萬海",
+      "buy_sell_shares": 3755,
+      "buy_sell_lots": 3.75,
+      "buy_shares": 117755,
+      "sell_shares": 114000
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
+      "sell_shares": 0
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
       "sell_shares": 0
     },
     {
       "code": "2436",
       "name": "偉詮電",
-      "buy_sell_shares": 10000,
-      "buy_sell_lots": 10.0,
-      "buy_shares": 10000,
+      "buy_sell_shares": 3000,
+      "buy_sell_lots": 3.0,
+      "buy_shares": 3000,
       "sell_shares": 0
     },
     {
-      "code": "1605",
-      "name": "華新",
-      "buy_sell_shares": 8000,
-      "buy_sell_lots": 8.0,
-      "buy_shares": 8000,
+      "code": "6166",
+      "name": "凌華",
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 2000,
       "sell_shares": 0
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 3000,
+      "sell_shares": 1000
     },
     {
       "code": "6202",
       "name": "盛群",
-      "buy_sell_shares": 8000,
-      "buy_sell_lots": 8.0,
-      "buy_shares": 8000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2812",
-      "name": "台中銀",
-      "buy_sell_shares": 6000,
-      "buy_sell_lots": 6.0,
-      "buy_shares": 6000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5288",
-      "name": "豐祥-KY",
-      "buy_sell_shares": 5000,
-      "buy_sell_lots": 5.0,
-      "buy_shares": 5000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1907",
-      "name": "永豐餘",
-      "buy_sell_shares": 5000,
-      "buy_sell_lots": 5.0,
-      "buy_shares": 5000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2354",
-      "name": "鴻準",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2889",
-      "name": "國票金",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "buy_sell_shares": 4000,
-      "buy_sell_lots": 4.0,
-      "buy_shares": 4000,
+      "buy_sell_shares": 2000,
+      "buy_sell_lots": 2.0,
+      "buy_shares": 2000,
       "sell_shares": 0
     },
     {
       "code": "2352",
       "name": "佳世達",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2634",
-      "name": "漢翔",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "code": "2328",
+      "name": "廣宇",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "1717",
-      "name": "長興",
-      "buy_sell_shares": 3000,
-      "buy_sell_lots": 3.0,
-      "buy_shares": 3000,
+      "code": "5469",
+      "name": "瀚宇博",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
-      "code": "2492",
-      "name": "華新科",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8150",
-      "name": "南茂",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5522",
-      "name": "遠雄",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8210",
-      "name": "勤誠",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2637",
-      "name": "慧洋-KY",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2206",
-      "name": "三陽工業",
-      "buy_sell_shares": 2000,
-      "buy_sell_lots": 2.0,
-      "buy_shares": 2000,
+      "code": "6579",
+      "name": "研揚",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
       "sell_shares": 0
     },
     {
@@ -2961,272 +2713,192 @@
       "sell_shares": 0
     },
     {
-      "code": "2329",
-      "name": "華泰",
+      "code": "2354",
+      "name": "鴻準",
       "buy_sell_shares": 1000,
       "buy_sell_lots": 1.0,
       "buy_shares": 1000,
       "sell_shares": 0
-    },
-    {
-      "code": "2362",
-      "name": "藍天",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2421",
-      "name": "建準",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2504",
-      "name": "國產",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8131",
-      "name": "福懋科",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6789",
-      "name": "采鈺",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6257",
-      "name": "矽格",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 2000,
-      "sell_shares": 1000
-    },
-    {
-      "code": "6449",
-      "name": "鈺邦",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6115",
-      "name": "鎰勝",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8114",
-      "name": "振樺電",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "1773",
-      "name": "勝一",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "5515",
-      "name": "建國",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2493",
-      "name": "揚博",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "9917",
-      "name": "中保科",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "4585",
-      "name": "達明",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "8163",
-      "name": "達方",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "2374",
-      "name": "佳能",
-      "buy_sell_shares": 1000,
-      "buy_sell_lots": 1.0,
-      "buy_shares": 1000,
-      "sell_shares": 0
-    },
-    {
-      "code": "6515",
-      "name": "穎崴",
-      "buy_sell_shares": 913,
-      "buy_sell_lots": 0.91,
-      "buy_shares": 1000,
-      "sell_shares": 87
-    },
-    {
-      "code": "7610",
-      "name": "聯友金屬-創",
-      "buy_sell_shares": -705,
-      "buy_sell_lots": -0.7,
-      "buy_shares": 0,
-      "sell_shares": 705
-    },
-    {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "buy_sell_shares": -936,
-      "buy_sell_lots": -0.94,
-      "buy_shares": 0,
-      "sell_shares": 936
-    },
-    {
-      "code": "1504",
-      "name": "東元",
-      "buy_sell_shares": -2000,
-      "buy_sell_lots": -2.0,
-      "buy_shares": 2000,
-      "sell_shares": 4000
     },
     {
       "code": "2498",
       "name": "宏達電",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
+      "sell_shares": 0
+    },
+    {
+      "code": "1582",
+      "name": "信錦",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
+      "sell_shares": 0
+    },
+    {
+      "code": "4906",
+      "name": "正文",
+      "buy_sell_shares": 1000,
+      "buy_sell_lots": 1.0,
+      "buy_shares": 1000,
+      "sell_shares": 0
+    },
+    {
+      "code": "5222",
+      "name": "全訊",
+      "buy_sell_shares": -1000,
+      "buy_sell_lots": -1.0,
+      "buy_shares": 0,
+      "sell_shares": 1000
+    },
+    {
+      "code": "2634",
+      "name": "漢翔",
       "buy_sell_shares": -3000,
       "buy_sell_lots": -3.0,
       "buy_shares": 0,
       "sell_shares": 3000
     },
     {
-      "code": "2441",
-      "name": "超豐",
-      "buy_sell_shares": -3000,
-      "buy_sell_lots": -3.0,
-      "buy_shares": 92000,
-      "sell_shares": 95000
-    },
-    {
-      "code": "7769",
-      "name": "鴻勁",
-      "buy_sell_shares": -7851,
-      "buy_sell_lots": -7.85,
-      "buy_shares": 12149,
-      "sell_shares": 20000
-    },
-    {
-      "code": "3023",
-      "name": "信邦",
-      "buy_sell_shares": -15000,
-      "buy_sell_lots": -15.0,
-      "buy_shares": 29000,
-      "sell_shares": 44000
+      "code": "2489",
+      "name": "瑞軒",
+      "buy_sell_shares": -5400,
+      "buy_sell_lots": -5.4,
+      "buy_shares": 0,
+      "sell_shares": 5400
     },
     {
       "code": "7722",
       "name": "LINEPAY",
-      "buy_sell_shares": -16000,
-      "buy_sell_lots": -16.0,
+      "buy_sell_shares": -9000,
+      "buy_sell_lots": -9.0,
       "buy_shares": 0,
-      "sell_shares": 16000
+      "sell_shares": 9000
     },
     {
-      "code": "6278",
-      "name": "台表科",
-      "buy_sell_shares": -18000,
-      "buy_sell_lots": -18.0,
-      "buy_shares": 28000,
-      "sell_shares": 46000
-    },
-    {
-      "code": "6670",
-      "name": "復盛應用",
-      "buy_sell_shares": -20000,
-      "buy_sell_lots": -20.0,
-      "buy_shares": 80000,
-      "sell_shares": 100000
+      "code": "3443",
+      "name": "創意",
+      "buy_sell_shares": -11146,
+      "buy_sell_lots": -11.15,
+      "buy_shares": 82854,
+      "sell_shares": 94000
     },
     {
       "code": "3014",
       "name": "聯陽",
-      "buy_sell_shares": -39000,
-      "buy_sell_lots": -39.0,
-      "buy_shares": 1000,
+      "buy_sell_shares": -21300,
+      "buy_sell_lots": -21.3,
+      "buy_shares": 20000,
+      "sell_shares": 41300
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "buy_sell_shares": -24540,
+      "buy_sell_lots": -24.54,
+      "buy_shares": 19460,
+      "sell_shares": 44000
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "buy_sell_shares": -25635,
+      "buy_sell_lots": -25.64,
+      "buy_shares": 3365,
+      "sell_shares": 29000
+    },
+    {
+      "code": "2360",
+      "name": "致茂",
+      "buy_sell_shares": -25901,
+      "buy_sell_lots": -25.9,
+      "buy_shares": 30099,
+      "sell_shares": 56000
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "buy_sell_shares": -29934,
+      "buy_sell_lots": -29.93,
+      "buy_shares": 10066,
       "sell_shares": 40000
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "buy_sell_shares": -34500,
+      "buy_sell_lots": -34.5,
+      "buy_shares": 299000,
+      "sell_shares": 333500
+    },
+    {
+      "code": "6196",
+      "name": "帆宣",
+      "buy_sell_shares": -36000,
+      "buy_sell_lots": -36.0,
+      "buy_shares": 0,
+      "sell_shares": 36000
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "buy_sell_shares": -37000,
+      "buy_sell_lots": -37.0,
+      "buy_shares": 50000,
+      "sell_shares": 87000
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "buy_sell_shares": -39910,
+      "buy_sell_lots": -39.91,
+      "buy_shares": 9090,
+      "sell_shares": 49000
     },
     {
       "code": "4961",
       "name": "天鈺",
-      "buy_sell_shares": -46000,
-      "buy_sell_lots": -46.0,
-      "buy_shares": 4000,
-      "sell_shares": 50000
+      "buy_sell_shares": -55000,
+      "buy_sell_lots": -55.0,
+      "buy_shares": 2000,
+      "sell_shares": 57000
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "buy_sell_shares": -57700,
-      "buy_sell_lots": -57.7,
-      "buy_shares": 1300,
-      "sell_shares": 59000
+      "code": "6670",
+      "name": "復盛應用",
+      "buy_sell_shares": -64000,
+      "buy_sell_lots": -64.0,
+      "buy_shares": 0,
+      "sell_shares": 64000
     },
     {
-      "code": "1560",
-      "name": "中砂",
-      "buy_sell_shares": -60000,
-      "buy_sell_lots": -60.0,
-      "buy_shares": 9000,
-      "sell_shares": 69000
+      "code": "1215",
+      "name": "卜蜂",
+      "buy_sell_shares": -69000,
+      "buy_sell_lots": -69.0,
+      "buy_shares": 88000,
+      "sell_shares": 157000
     },
     {
-      "code": "2383",
-      "name": "台光電",
-      "buy_sell_shares": -79200,
-      "buy_sell_lots": -79.2,
-      "buy_shares": 3800,
-      "sell_shares": 83000
+      "code": "1736",
+      "name": "喬山",
+      "buy_sell_shares": -70000,
+      "buy_sell_lots": -70.0,
+      "buy_shares": 0,
+      "sell_shares": 70000
     },
     {
-      "code": "6757",
-      "name": "台灣虎航",
+      "code": "4967",
+      "name": "十銓",
+      "buy_sell_shares": -79000,
+      "buy_sell_lots": -79.0,
+      "buy_shares": 0,
+      "sell_shares": 79000
+    },
+    {
+      "code": "7795",
+      "name": "長廣",
       "buy_sell_shares": -80000,
       "buy_sell_lots": -80.0,
       "buy_shares": 0,
@@ -3235,330 +2907,314 @@
     {
       "code": "6409",
       "name": "旭隼",
-      "buy_sell_shares": -82400,
-      "buy_sell_lots": -82.4,
+      "buy_sell_shares": -81000,
+      "buy_sell_lots": -81.0,
       "buy_shares": 0,
-      "sell_shares": 82400
+      "sell_shares": 81000
     },
     {
-      "code": "2454",
-      "name": "聯發科",
-      "buy_sell_shares": -90426,
-      "buy_sell_lots": -90.43,
-      "buy_shares": 393574,
-      "sell_shares": 484000
+      "code": "8996",
+      "name": "高力",
+      "buy_sell_shares": -113956,
+      "buy_sell_lots": -113.96,
+      "buy_shares": 42044,
+      "sell_shares": 156000
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "buy_sell_shares": -95137,
-      "buy_sell_lots": -95.14,
-      "buy_shares": 12046,
-      "sell_shares": 107183
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "buy_sell_shares": -96712,
-      "buy_sell_lots": -96.71,
-      "buy_shares": 35288,
-      "sell_shares": 132000
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "buy_sell_shares": -107754,
-      "buy_sell_lots": -107.75,
-      "buy_shares": 240246,
-      "sell_shares": 348000
-    },
-    {
-      "code": "4938",
-      "name": "和碩",
-      "buy_sell_shares": -113000,
-      "buy_sell_lots": -113.0,
-      "buy_shares": 708000,
-      "sell_shares": 821000
-    },
-    {
-      "code": "2645",
-      "name": "長榮航太",
-      "buy_sell_shares": -115000,
-      "buy_sell_lots": -115.0,
-      "buy_shares": 16000,
-      "sell_shares": 131000
-    },
-    {
-      "code": "3167",
-      "name": "大量",
-      "buy_sell_shares": -116000,
-      "buy_sell_lots": -116.0,
-      "buy_shares": 0,
-      "sell_shares": 116000
-    },
-    {
-      "code": "6442",
-      "name": "光聖",
-      "buy_sell_shares": -123000,
-      "buy_sell_lots": -123.0,
-      "buy_shares": 14000,
+      "code": "1560",
+      "name": "中砂",
+      "buy_sell_shares": -127760,
+      "buy_sell_lots": -127.76,
+      "buy_shares": 9240,
       "sell_shares": 137000
     },
     {
-      "code": "3034",
-      "name": "聯詠",
-      "buy_sell_shares": -130581,
-      "buy_sell_lots": -130.58,
-      "buy_shares": 155419,
-      "sell_shares": 286000
-    },
-    {
-      "code": "3406",
-      "name": "玉晶光",
-      "buy_sell_shares": -136000,
-      "buy_sell_lots": -136.0,
-      "buy_shares": 234000,
-      "sell_shares": 370000
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "buy_sell_shares": -137599,
-      "buy_sell_lots": -137.6,
-      "buy_shares": 22401,
-      "sell_shares": 160000
-    },
-    {
-      "code": "2385",
-      "name": "群光",
-      "buy_sell_shares": -157245,
-      "buy_sell_lots": -157.25,
-      "buy_shares": 133755,
-      "sell_shares": 291000
-    },
-    {
-      "code": "1513",
-      "name": "中興電",
-      "buy_sell_shares": -188000,
-      "buy_sell_lots": -188.0,
-      "buy_shares": 1000,
-      "sell_shares": 189000
-    },
-    {
-      "code": "3044",
-      "name": "健鼎",
-      "buy_sell_shares": -202000,
-      "buy_sell_lots": -202.0,
-      "buy_shares": 15000,
-      "sell_shares": 217000
-    },
-    {
-      "code": "1503",
-      "name": "士電",
-      "buy_sell_shares": -207000,
-      "buy_sell_lots": -207.0,
-      "buy_shares": 1000,
-      "sell_shares": 208000
-    },
-    {
-      "code": "5434",
-      "name": "崇越",
-      "buy_sell_shares": -236000,
-      "buy_sell_lots": -236.0,
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "buy_sell_shares": -154000,
+      "buy_sell_lots": -154.0,
       "buy_shares": 0,
-      "sell_shares": 236000
+      "sell_shares": 154000
     },
     {
-      "code": "6805",
-      "name": "富世達",
-      "buy_sell_shares": -241200,
-      "buy_sell_lots": -241.2,
-      "buy_shares": 0,
-      "sell_shares": 241200
-    },
-    {
-      "code": "1215",
-      "name": "卜蜂",
-      "buy_sell_shares": -282000,
-      "buy_sell_lots": -282.0,
-      "buy_shares": 0,
-      "sell_shares": 282000
-    },
-    {
-      "code": "00878",
-      "name": "國泰永續高股息",
-      "buy_sell_shares": -300000,
-      "buy_sell_lots": -300.0,
-      "buy_shares": 0,
-      "sell_shares": 300000
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "buy_sell_shares": -314347,
-      "buy_sell_lots": -314.35,
-      "buy_shares": 310653,
-      "sell_shares": 625000
-    },
-    {
-      "code": "00752",
-      "name": "中信中國50",
-      "buy_sell_shares": -500000,
-      "buy_sell_lots": -500.0,
-      "buy_shares": 0,
-      "sell_shares": 500000
-    },
-    {
-      "code": "3189",
-      "name": "景碩",
-      "buy_sell_shares": -520000,
-      "buy_sell_lots": -520.0,
-      "buy_shares": 67000,
-      "sell_shares": 587000
-    },
-    {
-      "code": "2458",
-      "name": "義隆",
-      "buy_sell_shares": -530000,
-      "buy_sell_lots": -530.0,
-      "buy_shares": 172000,
-      "sell_shares": 702000
-    },
-    {
-      "code": "9904",
-      "name": "寶成",
-      "buy_sell_shares": -569000,
-      "buy_sell_lots": -569.0,
-      "buy_shares": 1000,
-      "sell_shares": 570000
-    },
-    {
-      "code": "2353",
-      "name": "宏碁",
-      "buy_sell_shares": -600696,
-      "buy_sell_lots": -600.7,
-      "buy_shares": 19304,
-      "sell_shares": 620000
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "buy_sell_shares": -665523,
-      "buy_sell_lots": -665.52,
-      "buy_shares": 1477,
-      "sell_shares": 667000
-    },
-    {
-      "code": "2850",
-      "name": "新產",
-      "buy_sell_shares": -728000,
-      "buy_sell_lots": -728.0,
-      "buy_shares": 0,
-      "sell_shares": 728000
+      "code": "2455",
+      "name": "全新",
+      "buy_sell_shares": -172000,
+      "buy_sell_lots": -172.0,
+      "buy_shares": 828000,
+      "sell_shares": 1000000
     },
     {
       "code": "8046",
       "name": "南電",
-      "buy_sell_shares": -761346,
-      "buy_sell_lots": -761.35,
-      "buy_shares": 3654,
-      "sell_shares": 765000
+      "buy_sell_shares": -189253,
+      "buy_sell_lots": -189.25,
+      "buy_shares": 1747,
+      "sell_shares": 191000
     },
     {
-      "code": "6239",
-      "name": "力成",
-      "buy_sell_shares": -788754,
-      "buy_sell_lots": -788.75,
-      "buy_shares": 5246,
-      "sell_shares": 794000
-    },
-    {
-      "code": "6715",
-      "name": "嘉基",
-      "buy_sell_shares": -867000,
-      "buy_sell_lots": -867.0,
+      "code": "1503",
+      "name": "士電",
+      "buy_sell_shares": -206000,
+      "buy_sell_lots": -206.0,
       "buy_shares": 0,
-      "sell_shares": 867000
+      "sell_shares": 206000
     },
     {
-      "code": "2912",
-      "name": "統一超",
-      "buy_sell_shares": -892000,
-      "buy_sell_lots": -892.0,
-      "buy_shares": 3000,
-      "sell_shares": 895000
+      "code": "1513",
+      "name": "中興電",
+      "buy_sell_shares": -214208,
+      "buy_sell_lots": -214.21,
+      "buy_shares": 2792,
+      "sell_shares": 217000
     },
     {
-      "code": "2015",
-      "name": "豐興",
-      "buy_sell_shares": -894000,
-      "buy_sell_lots": -894.0,
+      "code": "3034",
+      "name": "聯詠",
+      "buy_sell_shares": -244300,
+      "buy_sell_lots": -244.3,
+      "buy_shares": 96000,
+      "sell_shares": 340300
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "buy_sell_shares": -245000,
+      "buy_sell_lots": -245.0,
       "buy_shares": 0,
-      "sell_shares": 894000
+      "sell_shares": 245000
     },
     {
-      "code": "1102",
-      "name": "亞泥",
-      "buy_sell_shares": -996146,
-      "buy_sell_lots": -996.15,
-      "buy_shares": 30854,
-      "sell_shares": 1027000
+      "code": "5434",
+      "name": "崇越",
+      "buy_sell_shares": -248000,
+      "buy_sell_lots": -248.0,
+      "buy_shares": 0,
+      "sell_shares": 248000
     },
     {
-      "code": "2211",
-      "name": "長榮鋼",
-      "buy_sell_shares": -1042000,
-      "buy_sell_lots": -1042.0,
-      "buy_shares": 1308000,
-      "sell_shares": 2350000
+      "code": "6805",
+      "name": "富世達",
+      "buy_sell_shares": -283000,
+      "buy_sell_lots": -283.0,
+      "buy_shares": 15000,
+      "sell_shares": 298000
     },
     {
-      "code": "2474",
-      "name": "可成",
-      "buy_sell_shares": -1048000,
-      "buy_sell_lots": -1048.0,
-      "buy_shares": 1000,
-      "sell_shares": 1049000
+      "code": "3017",
+      "name": "奇鋐",
+      "buy_sell_shares": -307664,
+      "buy_sell_lots": -307.66,
+      "buy_shares": 11336,
+      "sell_shares": 319000
     },
     {
       "code": "2357",
       "name": "華碩",
-      "buy_sell_shares": -1077175,
-      "buy_sell_lots": -1077.17,
-      "buy_shares": 157825,
-      "sell_shares": 1235000
+      "buy_sell_shares": -330087,
+      "buy_sell_lots": -330.09,
+      "buy_shares": 105113,
+      "sell_shares": 435200
     },
     {
-      "code": "2356",
-      "name": "英業達",
-      "buy_sell_shares": -1238326,
-      "buy_sell_lots": -1238.33,
-      "buy_shares": 185674,
-      "sell_shares": 1424000
+      "code": "7769",
+      "name": "鴻勁",
+      "buy_sell_shares": -333730,
+      "buy_sell_lots": -333.73,
+      "buy_shares": 12270,
+      "sell_shares": 346000
     },
     {
-      "code": "3026",
-      "name": "禾伸堂",
-      "buy_sell_shares": -1265000,
-      "buy_sell_lots": -1265.0,
+      "code": "8150",
+      "name": "南茂",
+      "buy_sell_shares": -336000,
+      "buy_sell_lots": -336.0,
       "buy_shares": 0,
-      "sell_shares": 1265000
+      "sell_shares": 336000
     },
     {
-      "code": "2368",
-      "name": "金像電",
-      "buy_sell_shares": -1276978,
-      "buy_sell_lots": -1276.98,
-      "buy_shares": 2022,
-      "sell_shares": 1279000
+      "code": "2454",
+      "name": "聯發科",
+      "buy_sell_shares": -357700,
+      "buy_sell_lots": -357.7,
+      "buy_shares": 134300,
+      "sell_shares": 492000
     },
     {
-      "code": "2603",
-      "name": "長榮",
-      "buy_sell_shares": -1402164,
-      "buy_sell_lots": -1402.16,
-      "buy_shares": 1005836,
-      "sell_shares": 2408000
+      "code": "6715",
+      "name": "嘉基",
+      "buy_sell_shares": -369000,
+      "buy_sell_lots": -369.0,
+      "buy_shares": 0,
+      "sell_shares": 369000
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "buy_sell_shares": -373303,
+      "buy_sell_lots": -373.3,
+      "buy_shares": 11697,
+      "sell_shares": 385000
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "buy_sell_shares": -436454,
+      "buy_sell_lots": -436.45,
+      "buy_shares": 301546,
+      "sell_shares": 738000
+    },
+    {
+      "code": "3167",
+      "name": "大量",
+      "buy_sell_shares": -450000,
+      "buy_sell_lots": -450.0,
+      "buy_shares": 0,
+      "sell_shares": 450000
+    },
+    {
+      "code": "6278",
+      "name": "台表科",
+      "buy_sell_shares": -484000,
+      "buy_sell_lots": -484.0,
+      "buy_shares": 16000,
+      "sell_shares": 500000
+    },
+    {
+      "code": "2458",
+      "name": "義隆",
+      "buy_sell_shares": -533000,
+      "buy_sell_lots": -533.0,
+      "buy_shares": 167000,
+      "sell_shares": 700000
+    },
+    {
+      "code": "2850",
+      "name": "新產",
+      "buy_sell_shares": -582000,
+      "buy_sell_lots": -582.0,
+      "buy_shares": 0,
+      "sell_shares": 582000
+    },
+    {
+      "code": "8021",
+      "name": "尖點",
+      "buy_sell_shares": -601000,
+      "buy_sell_lots": -601.0,
+      "buy_shares": 899000,
+      "sell_shares": 1500000
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "buy_sell_shares": -606000,
+      "buy_sell_lots": -606.0,
+      "buy_shares": 0,
+      "sell_shares": 606000
+    },
+    {
+      "code": "2015",
+      "name": "豐興",
+      "buy_sell_shares": -669000,
+      "buy_sell_lots": -669.0,
+      "buy_shares": 0,
+      "sell_shares": 669000
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "buy_sell_shares": -675000,
+      "buy_sell_lots": -675.0,
+      "buy_shares": 301000,
+      "sell_shares": 976000
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "buy_sell_shares": -749133,
+      "buy_sell_lots": -749.13,
+      "buy_shares": 6867,
+      "sell_shares": 756000
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "buy_sell_shares": -802000,
+      "buy_sell_lots": -802.0,
+      "buy_shares": 1000,
+      "sell_shares": 803000
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "buy_sell_shares": -812000,
+      "buy_sell_lots": -812.0,
+      "buy_shares": 2265000,
+      "sell_shares": 3077000
+    },
+    {
+      "code": "9904",
+      "name": "寶成",
+      "buy_sell_shares": -856652,
+      "buy_sell_lots": -856.65,
+      "buy_shares": 24348,
+      "sell_shares": 881000
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "buy_sell_shares": -878001,
+      "buy_sell_lots": -878.0,
+      "buy_shares": 1446999,
+      "sell_shares": 2325000
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "buy_sell_shares": -884000,
+      "buy_sell_lots": -884.0,
+      "buy_shares": 27000,
+      "sell_shares": 911000
+    },
+    {
+      "code": "6239",
+      "name": "力成",
+      "buy_sell_shares": -896000,
+      "buy_sell_lots": -896.0,
+      "buy_shares": 1000,
+      "sell_shares": 897000
+    },
+    {
+      "code": "2912",
+      "name": "統一超",
+      "buy_sell_shares": -899465,
+      "buy_sell_lots": -899.47,
+      "buy_shares": 2535,
+      "sell_shares": 902000
+    },
+    {
+      "code": "2211",
+      "name": "長榮鋼",
+      "buy_sell_shares": -1044000,
+      "buy_sell_lots": -1044.0,
+      "buy_shares": 1306000,
+      "sell_shares": 2350000
+    },
+    {
+      "code": "1102",
+      "name": "亞泥",
+      "buy_sell_shares": -1321752,
+      "buy_sell_lots": -1321.75,
+      "buy_shares": 19248,
+      "sell_shares": 1341000
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "buy_sell_shares": -1454492,
+      "buy_sell_lots": -1454.49,
+      "buy_shares": 7508,
+      "sell_shares": 1462000
     },
     {
       "code": "6890",
@@ -3569,236 +3225,228 @@
       "sell_shares": 1470000
     },
     {
-      "code": "8021",
-      "name": "尖點",
-      "buy_sell_shares": -1534216,
-      "buy_sell_lots": -1534.22,
-      "buy_shares": 0,
-      "sell_shares": 1534216
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "buy_sell_shares": -1984483,
-      "buy_sell_lots": -1984.48,
-      "buy_shares": 50517,
-      "sell_shares": 2035000
-    },
-    {
-      "code": "2379",
-      "name": "瑞昱",
-      "buy_sell_shares": -2620000,
-      "buy_sell_lots": -2620.0,
-      "buy_shares": 672000,
-      "sell_shares": 3292000
-    },
-    {
-      "code": "5876",
-      "name": "上海商銀",
-      "buy_sell_shares": -2914000,
-      "buy_sell_lots": -2914.0,
-      "buy_shares": 127000,
-      "sell_shares": 3041000
-    },
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "buy_sell_shares": -3010369,
-      "buy_sell_lots": -3010.37,
-      "buy_shares": 12631,
-      "sell_shares": 3023000
-    },
-    {
-      "code": "2903",
-      "name": "遠百",
-      "buy_sell_shares": -3159000,
-      "buy_sell_lots": -3159.0,
-      "buy_shares": 0,
-      "sell_shares": 3159000
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "buy_sell_shares": -3257784,
-      "buy_sell_lots": -3257.78,
-      "buy_shares": 184216,
-      "sell_shares": 3442000
-    },
-    {
-      "code": "3045",
-      "name": "台灣大",
-      "buy_sell_shares": -3258175,
-      "buy_sell_lots": -3258.18,
-      "buy_shares": 110825,
-      "sell_shares": 3369000
+      "code": "2356",
+      "name": "英業達",
+      "buy_sell_shares": -1547000,
+      "buy_sell_lots": -1547.0,
+      "buy_shares": 111000,
+      "sell_shares": 1658000
     },
     {
       "code": "2633",
       "name": "台灣高鐵",
-      "buy_sell_shares": -3336000,
-      "buy_sell_lots": -3336.0,
+      "buy_sell_shares": -2202000,
+      "buy_sell_lots": -2202.0,
       "buy_shares": 0,
-      "sell_shares": 3336000
+      "sell_shares": 2202000
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "buy_sell_shares": -3467179,
-      "buy_sell_lots": -3467.18,
-      "buy_shares": 147821,
-      "sell_shares": 3615000
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "buy_sell_shares": -2251592,
+      "buy_sell_lots": -2251.59,
+      "buy_shares": 96408,
+      "sell_shares": 2348000
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "buy_sell_shares": -2279000,
+      "buy_sell_lots": -2279.0,
+      "buy_shares": 1000,
+      "sell_shares": 2280000
     },
     {
       "code": "3711",
       "name": "日月光投控",
-      "buy_sell_shares": -3598331,
-      "buy_sell_lots": -3598.33,
-      "buy_shares": 844669,
-      "sell_shares": 4443000
+      "buy_sell_shares": -2356380,
+      "buy_sell_lots": -2356.38,
+      "buy_shares": 1077620,
+      "sell_shares": 3434000
     },
     {
-      "code": "4763",
-      "name": "材料*-KY",
-      "buy_sell_shares": -4082000,
-      "buy_sell_lots": -4082.0,
-      "buy_shares": 0,
-      "sell_shares": 4082000
+      "code": "4904",
+      "name": "遠傳",
+      "buy_sell_shares": -2507709,
+      "buy_sell_lots": -2507.71,
+      "buy_shares": 12291,
+      "sell_shares": 2520000
     },
     {
-      "code": "4915",
-      "name": "致伸",
-      "buy_sell_shares": -4529000,
-      "buy_sell_lots": -4529.0,
+      "code": "3037",
+      "name": "欣興",
+      "buy_sell_shares": -2730000,
+      "buy_sell_lots": -2730.0,
+      "buy_shares": 98000,
+      "sell_shares": 2828000
+    },
+    {
+      "code": "5876",
+      "name": "上海商銀",
+      "buy_sell_shares": -2833000,
+      "buy_sell_lots": -2833.0,
+      "buy_shares": 404000,
+      "sell_shares": 3237000
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "buy_sell_shares": -2931736,
+      "buy_sell_lots": -2931.74,
+      "buy_shares": 232264,
+      "sell_shares": 3164000
+    },
+    {
+      "code": "2903",
+      "name": "遠百",
+      "buy_sell_shares": -3152000,
+      "buy_sell_lots": -3152.0,
       "buy_shares": 0,
-      "sell_shares": 4529000
+      "sell_shares": 3152000
     },
     {
       "code": "1216",
       "name": "統一",
-      "buy_sell_shares": -4793101,
-      "buy_sell_lots": -4793.1,
-      "buy_shares": 176899,
-      "sell_shares": 4970000
+      "buy_sell_shares": -3723262,
+      "buy_sell_lots": -3723.26,
+      "buy_shares": 123738,
+      "sell_shares": 3847000
     },
     {
-      "code": "2883",
-      "name": "凱基金",
-      "buy_sell_shares": -7293061,
-      "buy_sell_lots": -7293.06,
-      "buy_shares": 5512939,
-      "sell_shares": 12806000
+      "code": "4763",
+      "name": "材料*-KY",
+      "buy_sell_shares": -4080000,
+      "buy_sell_lots": -4080.0,
+      "buy_shares": 0,
+      "sell_shares": 4080000
     },
     {
-      "code": "2881",
-      "name": "富邦金",
-      "buy_sell_shares": -8495036,
-      "buy_sell_lots": -8495.04,
-      "buy_shares": 514964,
-      "sell_shares": 9010000
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "buy_sell_shares": -8688392,
-      "buy_sell_lots": -8688.39,
-      "buy_shares": 5716608,
-      "sell_shares": 14405000
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "buy_sell_shares": -10462000,
-      "buy_sell_lots": -10462.0,
-      "buy_shares": 30000,
-      "sell_shares": 10492000
+      "code": "4915",
+      "name": "致伸",
+      "buy_sell_shares": -4820000,
+      "buy_sell_lots": -4820.0,
+      "buy_shares": 0,
+      "sell_shares": 4820000
     },
     {
       "code": "2892",
       "name": "第一金",
-      "buy_sell_shares": -10958467,
-      "buy_sell_lots": -10958.47,
-      "buy_shares": 999533,
-      "sell_shares": 11958000
+      "buy_sell_shares": -5070596,
+      "buy_sell_lots": -5070.6,
+      "buy_shares": 369404,
+      "sell_shares": 5440000
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "buy_sell_shares": -6548000,
+      "buy_sell_lots": -6548.0,
+      "buy_shares": 6386000,
+      "sell_shares": 12934000
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "buy_sell_shares": -7427469,
+      "buy_sell_lots": -7427.47,
+      "buy_shares": 730531,
+      "sell_shares": 8158000
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "buy_sell_shares": -8584551,
+      "buy_sell_lots": -8584.55,
+      "buy_shares": 4653449,
+      "sell_shares": 13238000
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "buy_sell_shares": -8835200,
+      "buy_sell_lots": -8835.2,
+      "buy_shares": 28800,
+      "sell_shares": 8864000
     },
     {
       "code": "2845",
       "name": "遠東銀",
-      "buy_sell_shares": -13419000,
-      "buy_sell_lots": -13419.0,
-      "buy_shares": 3000,
-      "sell_shares": 13422000
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "buy_sell_shares": -13796565,
-      "buy_sell_lots": -13796.57,
-      "buy_shares": 536435,
-      "sell_shares": 14333000
-    },
-    {
-      "code": "2105",
-      "name": "正新",
-      "buy_sell_shares": -14818000,
-      "buy_sell_lots": -14818.0,
-      "buy_shares": 15987000,
-      "sell_shares": 30805000
+      "buy_sell_shares": -10738000,
+      "buy_sell_lots": -10738.0,
+      "buy_shares": 0,
+      "sell_shares": 10738000
     },
     {
       "code": "2887",
       "name": "台新新光金",
-      "buy_sell_shares": -17409826,
-      "buy_sell_lots": -17409.83,
-      "buy_shares": 8634174,
-      "sell_shares": 26044000
+      "buy_sell_shares": -10788104,
+      "buy_sell_lots": -10788.1,
+      "buy_shares": 8972896,
+      "sell_shares": 19761000
     },
     {
-      "code": "2618",
-      "name": "長榮航",
-      "buy_sell_shares": -24333000,
-      "buy_sell_lots": -24333.0,
-      "buy_shares": 7725000,
-      "sell_shares": 32058000
+      "code": "2884",
+      "name": "玉山金",
+      "buy_sell_shares": -12933480,
+      "buy_sell_lots": -12933.48,
+      "buy_shares": 337520,
+      "sell_shares": 13271000
+    },
+    {
+      "code": "2105",
+      "name": "正新",
+      "buy_sell_shares": -23296401,
+      "buy_sell_lots": -23296.4,
+      "buy_shares": 7020599,
+      "sell_shares": 30317000
     },
     {
       "code": "1303",
       "name": "南亞",
-      "buy_sell_shares": -28485000,
-      "buy_sell_lots": -28485.0,
-      "buy_shares": 191000,
-      "sell_shares": 28676000
+      "buy_sell_shares": -23736308,
+      "buy_sell_lots": -23736.31,
+      "buy_shares": 32692,
+      "sell_shares": 23769000
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "buy_sell_shares": -29382150,
+      "buy_sell_lots": -29382.15,
+      "buy_shares": 892850,
+      "sell_shares": 30275000
     },
     {
       "code": "2890",
       "name": "永豐金",
-      "buy_sell_shares": -42331446,
-      "buy_sell_lots": -42331.45,
-      "buy_shares": 2943554,
-      "sell_shares": 45275000
+      "buy_sell_shares": -38852499,
+      "buy_sell_lots": -38852.5,
+      "buy_shares": 3092501,
+      "sell_shares": 41945000
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "buy_sell_shares": -110023796,
-      "buy_sell_lots": -110023.8,
-      "buy_shares": 1227204,
-      "sell_shares": 111251000
+      "buy_sell_shares": -107450036,
+      "buy_sell_lots": -107450.04,
+      "buy_shares": 897360,
+      "sell_shares": 108347396
     },
     {
       "code": "2891",
       "name": "中信金",
-      "buy_sell_shares": -127973162,
-      "buy_sell_lots": -127973.16,
-      "buy_shares": 14055838,
-      "sell_shares": 142029000
+      "buy_sell_shares": -142946475,
+      "buy_sell_lots": -142946.48,
+      "buy_shares": 4966575,
+      "sell_shares": 147913050
     },
     {
       "code": "2880",
       "name": "華南金",
-      "buy_sell_shares": -145481763,
-      "buy_sell_lots": -145481.76,
-      "buy_shares": 448237,
-      "sell_shares": 145930000
+      "buy_sell_shares": -143524467,
+      "buy_sell_lots": -143524.47,
+      "buy_shares": 335693,
+      "sell_shares": 143860160
     }
   ]
 }

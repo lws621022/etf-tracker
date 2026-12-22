@@ -1,62 +1,44 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "ranges": [
     "day"
   ],
   "investmentTrust": {
     "day": [
       {
-        "code": "2303",
-        "name": "聯電",
-        "buySell": 27728.68,
-        "amount": 0
-      },
-      {
         "code": "6505",
         "name": "台塑化",
-        "buySell": 25504.69,
+        "buySell": 26301.42,
         "amount": 0
       },
       {
         "code": "3702",
         "name": "大聯大",
-        "buySell": 16024.0,
+        "buySell": 15943.6,
         "amount": 0
       },
       {
         "code": "2382",
         "name": "廣達",
-        "buySell": 15910.32,
+        "buySell": 15484.81,
         "amount": 0
       },
       {
         "code": "3706",
         "name": "神達",
-        "buySell": 14527.0,
+        "buySell": 14869.0,
         "amount": 0
       },
       {
-        "code": "1301",
-        "name": "台塑",
-        "buySell": 13365.04,
+        "code": "2303",
+        "name": "聯電",
+        "buySell": 11120.79,
         "amount": 0
       },
       {
         "code": "2317",
         "name": "鴻海",
-        "buySell": 10792.8,
-        "amount": 0
-      },
-      {
-        "code": "3036",
-        "name": "文曄",
-        "buySell": 10417.79,
-        "amount": 0
-      },
-      {
-        "code": "00631L",
-        "name": "元大台灣50正2",
-        "buySell": 10121.0,
+        "buySell": 10347.52,
         "amount": 0
       },
       {
@@ -66,63 +48,63 @@
         "amount": 0
       },
       {
-        "code": "2882",
-        "name": "國泰金",
-        "buySell": 9016.3,
+        "code": "2408",
+        "name": "南亞科",
+        "buySell": 9305.85,
         "amount": 0
       },
       {
-        "code": "2408",
-        "name": "南亞科",
-        "buySell": 7812.41,
+        "code": "2882",
+        "name": "國泰金",
+        "buySell": 9302.59,
+        "amount": 0
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "buySell": 8840.0,
         "amount": 0
       },
       {
         "code": "2301",
         "name": "光寶科",
-        "buySell": 7277.01,
-        "amount": 0
-      },
-      {
-        "code": "2451",
-        "name": "創見",
-        "buySell": 7025.0,
+        "buySell": 7753.93,
         "amount": 0
       },
       {
         "code": "2851",
         "name": "中再保",
-        "buySell": 5660.0,
-        "amount": 0
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "buySell": 5479.0,
+        "buySell": 5727.0,
         "amount": 0
       },
       {
         "code": "2449",
         "name": "京元電子",
-        "buySell": 5439.43,
+        "buySell": 5268.25,
         "amount": 0
       },
       {
-        "code": "6669",
-        "name": "緯穎",
-        "buySell": 4895.96,
+        "code": "2451",
+        "name": "創見",
+        "buySell": 5158.5,
+        "amount": 0
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "buySell": 4752.0,
+        "amount": 0
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "buySell": 4650.0,
         "amount": 0
       },
       {
         "code": "1229",
         "name": "聯華",
-        "buySell": 4492.0,
-        "amount": 0
-      },
-      {
-        "code": "2501",
-        "name": "國建",
-        "buySell": 4226.0,
+        "buySell": 4461.0,
         "amount": 0
       },
       {
@@ -132,351 +114,375 @@
         "amount": 0
       },
       {
+        "code": "6669",
+        "name": "緯穎",
+        "buySell": 3738.93,
+        "amount": 0
+      },
+      {
+        "code": "2316",
+        "name": "楠梓電",
+        "buySell": 3558.0,
+        "amount": 0
+      },
+      {
         "code": "2610",
         "name": "華航",
-        "buySell": 3013.0,
+        "buySell": 3264.0,
         "amount": 0
       },
       {
         "code": "8926",
         "name": "台汽電",
-        "buySell": 2979.0,
-        "amount": 0
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "buySell": 2961.07,
-        "amount": 0
-      },
-      {
-        "code": "6213",
-        "name": "聯茂",
-        "buySell": 2856.0,
-        "amount": 0
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "buySell": 2839.37,
-        "amount": 0
-      },
-      {
-        "code": "2049",
-        "name": "上銀",
-        "buySell": 2735.0,
-        "amount": 0
-      },
-      {
-        "code": "5871",
-        "name": "中租-KY",
-        "buySell": 2380.49,
-        "amount": 0
-      },
-      {
-        "code": "3005",
-        "name": "神基",
-        "buySell": 2323.0,
-        "amount": 0
-      },
-      {
-        "code": "0050",
-        "name": "元大台灣50",
-        "buySell": 2200.0,
-        "amount": 0
-      },
-      {
-        "code": "2609",
-        "name": "陽明",
-        "buySell": 2165.0,
-        "amount": 0
-      },
-      {
-        "code": "2885",
-        "name": "元大金",
-        "buySell": 1640.5,
+        "buySell": 3247.0,
         "amount": 0
       },
       {
         "code": "2027",
         "name": "大成鋼",
-        "buySell": 1407.0,
+        "buySell": 3237.15,
         "amount": 0
       },
       {
-        "code": "2308",
-        "name": "台達電",
-        "buySell": 1300.07,
+        "code": "2049",
+        "name": "上銀",
+        "buySell": 3110.17,
         "amount": 0
       },
       {
-        "code": "2393",
-        "name": "億光",
-        "buySell": 1090.0,
+        "code": "2501",
+        "name": "國建",
+        "buySell": 2732.0,
         "amount": 0
       },
       {
-        "code": "2607",
-        "name": "榮運",
-        "buySell": 1086.0,
+        "code": "2609",
+        "name": "陽明",
+        "buySell": 2630.29,
         "amount": 0
       },
       {
-        "code": "6415",
-        "name": "矽力*-KY",
-        "buySell": 1086.0,
+        "code": "3005",
+        "name": "神基",
+        "buySell": 2370.0,
         "amount": 0
       },
       {
-        "code": "2395",
-        "name": "研華",
-        "buySell": 976.0,
+        "code": "6213",
+        "name": "聯茂",
+        "buySell": 2082.0,
         "amount": 0
       },
       {
-        "code": "1519",
-        "name": "華城",
-        "buySell": 795.0,
+        "code": "1802",
+        "name": "台玻",
+        "buySell": 1909.0,
+        "amount": 0
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "buySell": 1653.71,
+        "amount": 0
+      },
+      {
+        "code": "0050",
+        "name": "元大台灣50",
+        "buySell": 1620.0,
+        "amount": 0
+      },
+      {
+        "code": "2313",
+        "name": "華通",
+        "buySell": 1397.0,
         "amount": 0
       },
       {
         "code": "3596",
         "name": "智易",
-        "buySell": 770.0,
+        "buySell": 1271.0,
         "amount": 0
       },
       {
-        "code": "5269",
-        "name": "祥碩",
-        "buySell": 738.55,
+        "code": "2542",
+        "name": "興富發",
+        "buySell": 1264.9,
         "amount": 0
       },
       {
-        "code": "2377",
-        "name": "微星",
-        "buySell": 678.0,
+        "code": "2603",
+        "name": "長榮",
+        "buySell": 1171.07,
         "amount": 0
       },
       {
-        "code": "2464",
-        "name": "盟立",
-        "buySell": 628.0,
+        "code": "4919",
+        "name": "新唐",
+        "buySell": 976.0,
+        "amount": 0
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "buySell": 935.38,
+        "amount": 0
+      },
+      {
+        "code": "6531",
+        "name": "愛普*",
+        "buySell": 925.0,
         "amount": 0
       },
       {
         "code": "1319",
         "name": "東陽",
-        "buySell": 623.0,
+        "buySell": 865.0,
         "amount": 0
       },
       {
-        "code": "00988A",
-        "name": "主動統一全球創新",
-        "buySell": 600.0,
+        "code": "6271",
+        "name": "同欣電",
+        "buySell": 859.0,
         "amount": 0
       },
       {
-        "code": "2330",
-        "name": "台積電",
-        "buySell": 583.37,
+        "code": "2607",
+        "name": "榮運",
+        "buySell": 800.0,
         "amount": 0
       },
       {
-        "code": "3010",
-        "name": "華立",
-        "buySell": 565.0,
-        "amount": 0
-      },
-      {
-        "code": "3533",
-        "name": "嘉澤",
-        "buySell": 532.75,
+        "code": "5269",
+        "name": "祥碩",
+        "buySell": 788.0,
         "amount": 0
       },
       {
         "code": "2597",
         "name": "潤弘",
-        "buySell": 522.0,
+        "buySell": 664.0,
         "amount": 0
       },
       {
-        "code": "8112",
-        "name": "至上",
-        "buySell": 511.0,
+        "code": "2377",
+        "name": "微星",
+        "buySell": 642.0,
+        "amount": 0
+      },
+      {
+        "code": "3023",
+        "name": "信邦",
+        "buySell": 617.0,
+        "amount": 0
+      },
+      {
+        "code": "2393",
+        "name": "億光",
+        "buySell": 602.0,
+        "amount": 0
+      },
+      {
+        "code": "00713",
+        "name": "元大台灣高息低波",
+        "buySell": 560.0,
+        "amount": 0
+      },
+      {
+        "code": "1477",
+        "name": "聚陽",
+        "buySell": 535.0,
+        "amount": 0
+      },
+      {
+        "code": "3026",
+        "name": "禾伸堂",
+        "buySell": 534.0,
+        "amount": 0
+      },
+      {
+        "code": "00988A",
+        "name": "主動統一全球創新",
+        "buySell": 500.0,
+        "amount": 0
+      },
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "buySell": 437.94,
         "amount": 0
       },
       {
         "code": "2606",
         "name": "裕民",
-        "buySell": 491.0,
+        "buySell": 434.0,
         "amount": 0
       },
       {
-        "code": "2355",
-        "name": "敬鵬",
-        "buySell": 480.0,
+        "code": "6526",
+        "name": "達發",
+        "buySell": 421.0,
         "amount": 0
       },
       {
-        "code": "2855",
-        "name": "統一證",
-        "buySell": 445.0,
-        "amount": 0
-      },
-      {
-        "code": "2006",
-        "name": "東和鋼鐵",
-        "buySell": 441.0,
-        "amount": 0
-      },
-      {
-        "code": "2412",
-        "name": "中華電",
-        "buySell": 432.16,
-        "amount": 0
-      },
-      {
-        "code": "1210",
-        "name": "大成",
+        "code": "6214",
+        "name": "精誠",
         "buySell": 402.0,
         "amount": 0
       },
       {
         "code": "00646",
         "name": "元大S&P500",
-        "buySell": 390.0,
+        "buySell": 400.0,
         "amount": 0
       },
       {
-        "code": "1477",
-        "name": "聚陽",
-        "buySell": 376.0,
+        "code": "2645",
+        "name": "長榮航太",
+        "buySell": 398.0,
         "amount": 0
       },
       {
-        "code": "1232",
-        "name": "大統益",
-        "buySell": 354.0,
+        "code": "6415",
+        "name": "矽力*-KY",
+        "buySell": 387.0,
         "amount": 0
       },
       {
-        "code": "2467",
-        "name": "志聖",
-        "buySell": 312.36,
+        "code": "2412",
+        "name": "中華電",
+        "buySell": 369.38,
         "amount": 0
       },
       {
-        "code": "3605",
-        "name": "宏致",
-        "buySell": 310.0,
+        "code": "3406",
+        "name": "玉晶光",
+        "buySell": 363.0,
         "amount": 0
       },
       {
-        "code": "6531",
-        "name": "愛普*",
-        "buySell": 286.0,
+        "code": "3010",
+        "name": "華立",
+        "buySell": 348.0,
         "amount": 0
       },
       {
-        "code": "2316",
-        "name": "楠梓電",
-        "buySell": 245.0,
+        "code": "2330",
+        "name": "台積電",
+        "buySell": 343.49,
         "amount": 0
       },
       {
-        "code": "1795",
-        "name": "美時",
-        "buySell": 227.0,
+        "code": "00680L",
+        "name": "元大美債20正2",
+        "buySell": 330.0,
         "amount": 0
       },
       {
-        "code": "8039",
-        "name": "台虹",
-        "buySell": 179.0,
+        "code": "2344",
+        "name": "華邦電",
+        "buySell": 323.23,
+        "amount": 0
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "buySell": 312.0,
+        "amount": 0
+      },
+      {
+        "code": "3532",
+        "name": "台勝科",
+        "buySell": 300.0,
+        "amount": 0
+      },
+      {
+        "code": "1326",
+        "name": "台化",
+        "buySell": 282.0,
+        "amount": 0
+      },
+      {
+        "code": "2355",
+        "name": "敬鵬",
+        "buySell": 280.0,
+        "amount": 0
+      },
+      {
+        "code": "8112",
+        "name": "至上",
+        "buySell": 260.0,
         "amount": 0
       },
       {
         "code": "6139",
         "name": "亞翔",
-        "buySell": 178.4,
+        "buySell": 215.0,
+        "amount": 0
+      },
+      {
+        "code": "1210",
+        "name": "大成",
+        "buySell": 200.0,
         "amount": 0
       },
       {
         "code": "9939",
         "name": "宏全",
-        "buySell": 175.0,
-        "amount": 0
-      },
-      {
-        "code": "0056",
-        "name": "元大高股息",
-        "buySell": 175.0,
-        "amount": 0
-      },
-      {
-        "code": "8464",
-        "name": "億豐",
-        "buySell": 173.0,
-        "amount": 0
-      },
-      {
-        "code": "8996",
-        "name": "高力",
-        "buySell": 171.0,
-        "amount": 0
-      },
-      {
-        "code": "6472",
-        "name": "保瑞",
-        "buySell": 134.0,
-        "amount": 0
-      },
-      {
-        "code": "2360",
-        "name": "致茂",
-        "buySell": 127.42,
+        "buySell": 198.0,
         "amount": 0
       },
       {
         "code": "1476",
         "name": "儒鴻",
-        "buySell": 119.48,
-        "amount": 0
-      },
-      {
-        "code": "2337",
-        "name": "旺宏",
-        "buySell": 109.0,
-        "amount": 0
-      },
-      {
-        "code": "2207",
-        "name": "和泰車",
-        "buySell": 105.0,
+        "buySell": 183.65,
         "amount": 0
       },
       {
         "code": "7750",
         "name": "新代",
-        "buySell": 102.0,
+        "buySell": 173.0,
         "amount": 0
       },
       {
-        "code": "2455",
-        "name": "全新",
-        "buySell": 100.0,
+        "code": "1232",
+        "name": "大統益",
+        "buySell": 166.0,
         "amount": 0
       },
       {
-        "code": "2542",
-        "name": "興富發",
-        "buySell": 100.0,
+        "code": "8464",
+        "name": "億豐",
+        "buySell": 158.98,
         "amount": 0
       },
       {
-        "code": "9941",
-        "name": "裕融",
-        "buySell": 100.0,
+        "code": "0056",
+        "name": "元大高股息",
+        "buySell": 152.0,
+        "amount": 0
+      },
+      {
+        "code": "2855",
+        "name": "統一證",
+        "buySell": 151.1,
+        "amount": 0
+      },
+      {
+        "code": "3533",
+        "name": "嘉澤",
+        "buySell": 135.0,
+        "amount": 0
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "buySell": 111.0,
+        "amount": 0
+      },
+      {
+        "code": "1795",
+        "name": "美時",
+        "buySell": 108.0,
         "amount": 0
       },
       {
@@ -486,146 +492,104 @@
         "amount": 0
       },
       {
-        "code": "6446",
-        "name": "藥華藥",
-        "buySell": 88.83,
+        "code": "2207",
+        "name": "和泰車",
+        "buySell": 97.11,
         "amount": 0
       },
       {
-        "code": "3037",
-        "name": "欣興",
-        "buySell": 87.79,
+        "code": "2441",
+        "name": "超豐",
+        "buySell": 97.0,
         "amount": 0
       },
       {
         "code": "5880",
         "name": "合庫金",
-        "buySell": 79.01,
+        "buySell": 84.26,
         "amount": 0
       },
       {
-        "code": "00713",
-        "name": "元大台灣高息低波",
-        "buySell": 70.0,
-        "amount": 0
-      },
-      {
-        "code": "2615",
-        "name": "萬海",
-        "buySell": 66.56,
-        "amount": 0
-      },
-      {
-        "code": "6414",
-        "name": "樺漢",
-        "buySell": 65.0,
-        "amount": 0
-      },
-      {
-        "code": "3532",
-        "name": "台勝科",
-        "buySell": 64.0,
-        "amount": 0
-      },
-      {
-        "code": "2409",
-        "name": "友達",
-        "buySell": 62.26,
-        "amount": 0
-      },
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "buySell": 62.0,
-        "amount": 0
-      },
-      {
-        "code": "1590",
-        "name": "亞德客-KY",
-        "buySell": 60.64,
-        "amount": 0
-      },
-      {
-        "code": "6526",
-        "name": "達發",
-        "buySell": 57.0,
-        "amount": 0
-      },
-      {
-        "code": "3481",
-        "name": "群創",
-        "buySell": 56.98,
-        "amount": 0
-      },
-      {
-        "code": "2347",
-        "name": "聯強",
-        "buySell": 56.0,
-        "amount": 0
-      },
-      {
-        "code": "6691",
-        "name": "洋基工程",
-        "buySell": 50.3,
-        "amount": 0
-      },
-      {
-        "code": "6770",
-        "name": "力積電",
-        "buySell": 45.9,
-        "amount": 0
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "buySell": 35.02,
-        "amount": 0
-      },
-      {
-        "code": "3653",
-        "name": "健策",
-        "buySell": 28.04,
-        "amount": 0
-      },
-      {
-        "code": "3008",
-        "name": "大立光",
-        "buySell": 27.12,
-        "amount": 0
-      },
-      {
-        "code": "3030",
-        "name": "德律",
-        "buySell": 26.0,
-        "amount": 0
-      },
-      {
-        "code": "2834",
-        "name": "臺企銀",
-        "buySell": 24.0,
-        "amount": 0
-      },
-      {
-        "code": "2363",
-        "name": "矽統",
-        "buySell": 23.0,
-        "amount": 0
-      },
-      {
-        "code": "2002",
-        "name": "中鋼",
-        "buySell": 22.0,
-        "amount": 0
-      },
-      {
-        "code": "8454",
-        "name": "富邦媒",
-        "buySell": 21.05,
+        "code": "6472",
+        "name": "保瑞",
+        "buySell": 81.0,
         "amount": 0
       },
       {
         "code": "8081",
         "name": "致新",
+        "buySell": 70.3,
+        "amount": 0
+      },
+      {
+        "code": "1519",
+        "name": "華城",
+        "buySell": 68.0,
+        "amount": 0
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "buySell": 65.93,
+        "amount": 0
+      },
+      {
+        "code": "1301",
+        "name": "台塑",
+        "buySell": 62.32,
+        "amount": 0
+      },
+      {
+        "code": "6257",
+        "name": "矽格",
+        "buySell": 57.0,
+        "amount": 0
+      },
+      {
+        "code": "6691",
+        "name": "洋基工程",
+        "buySell": 54.0,
+        "amount": 0
+      },
+      {
+        "code": "9941",
+        "name": "裕融",
+        "buySell": 50.0,
+        "amount": 0
+      },
+      {
+        "code": "3029",
+        "name": "零壹",
+        "buySell": 49.0,
+        "amount": 0
+      },
+      {
+        "code": "2347",
+        "name": "聯強",
+        "buySell": 43.3,
+        "amount": 0
+      },
+      {
+        "code": "6782",
+        "name": "視陽",
+        "buySell": 30.0,
+        "amount": 0
+      },
+      {
+        "code": "2337",
+        "name": "旺宏",
+        "buySell": 27.0,
+        "amount": 0
+      },
+      {
+        "code": "2637",
+        "name": "慧洋-KY",
+        "buySell": 23.0,
+        "amount": 0
+      },
+      {
+        "code": "8016",
+        "name": "矽創",
         "buySell": 21.0,
         "amount": 0
       },
@@ -636,159 +600,141 @@
         "amount": 0
       },
       {
-        "code": "4576",
-        "name": "大銀微系統",
-        "buySell": 17.0,
+        "code": "2812",
+        "name": "台中銀",
+        "buySell": 15.77,
         "amount": 0
       },
       {
-        "code": "2388",
-        "name": "威盛",
-        "buySell": 17.0,
+        "code": "2834",
+        "name": "臺企銀",
+        "buySell": 15.68,
         "amount": 0
       },
       {
-        "code": "3006",
-        "name": "晶豪科",
-        "buySell": 16.0,
+        "code": "2464",
+        "name": "盟立",
+        "buySell": 11.0,
         "amount": 0
       },
       {
-        "code": "3035",
-        "name": "智原",
-        "buySell": 13.0,
-        "amount": 0
-      },
-      {
-        "code": "2838",
-        "name": "聯邦銀",
-        "buySell": 12.0,
+        "code": "2363",
+        "name": "矽統",
+        "buySell": 7.0,
         "amount": 0
       },
       {
         "code": "2401",
         "name": "凌陽",
-        "buySell": 11.0,
+        "buySell": 5.0,
+        "amount": 0
+      },
+      {
+        "code": "2409",
+        "name": "友達",
+        "buySell": 5.0,
+        "amount": 0
+      },
+      {
+        "code": "6770",
+        "name": "力積電",
+        "buySell": 5.0,
+        "amount": 0
+      },
+      {
+        "code": "1504",
+        "name": "東元",
+        "buySell": 4.59,
+        "amount": 0
+      },
+      {
+        "code": "2388",
+        "name": "威盛",
+        "buySell": 4.0,
+        "amount": 0
+      },
+      {
+        "code": "2467",
+        "name": "志聖",
+        "buySell": 4.0,
+        "amount": 0
+      },
+      {
+        "code": "6515",
+        "name": "穎崴",
+        "buySell": 4.0,
         "amount": 0
       },
       {
         "code": "6005",
         "name": "群益證",
-        "buySell": 11.0,
+        "buySell": 3.94,
         "amount": 0
       },
       {
-        "code": "1101",
-        "name": "台泥",
-        "buySell": 11.0,
+        "code": "2615",
+        "name": "萬海",
+        "buySell": 3.75,
+        "amount": 0
+      },
+      {
+        "code": "3035",
+        "name": "智原",
+        "buySell": 3.0,
+        "amount": 0
+      },
+      {
+        "code": "3006",
+        "name": "晶豪科",
+        "buySell": 3.0,
         "amount": 0
       },
       {
         "code": "2436",
         "name": "偉詮電",
-        "buySell": 10.0,
+        "buySell": 3.0,
         "amount": 0
       },
       {
-        "code": "1605",
-        "name": "華新",
-        "buySell": 8.0,
+        "code": "6166",
+        "name": "凌華",
+        "buySell": 2.0,
+        "amount": 0
+      },
+      {
+        "code": "3481",
+        "name": "群創",
+        "buySell": 2.0,
         "amount": 0
       },
       {
         "code": "6202",
         "name": "盛群",
-        "buySell": 8.0,
-        "amount": 0
-      },
-      {
-        "code": "2812",
-        "name": "台中銀",
-        "buySell": 6.0,
-        "amount": 0
-      },
-      {
-        "code": "5288",
-        "name": "豐祥-KY",
-        "buySell": 5.0,
-        "amount": 0
-      },
-      {
-        "code": "1907",
-        "name": "永豐餘",
-        "buySell": 5.0,
-        "amount": 0
-      },
-      {
-        "code": "2354",
-        "name": "鴻準",
-        "buySell": 4.0,
-        "amount": 0
-      },
-      {
-        "code": "2889",
-        "name": "國票金",
-        "buySell": 4.0,
-        "amount": 0
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "buySell": 4.0,
+        "buySell": 2.0,
         "amount": 0
       },
       {
         "code": "2352",
         "name": "佳世達",
-        "buySell": 3.0,
+        "buySell": 1.0,
         "amount": 0
       },
       {
-        "code": "2634",
-        "name": "漢翔",
-        "buySell": 3.0,
+        "code": "2328",
+        "name": "廣宇",
+        "buySell": 1.0,
         "amount": 0
       },
       {
-        "code": "1717",
-        "name": "長興",
-        "buySell": 3.0,
+        "code": "5469",
+        "name": "瀚宇博",
+        "buySell": 1.0,
         "amount": 0
       },
       {
-        "code": "2492",
-        "name": "華新科",
-        "buySell": 2.0,
-        "amount": 0
-      },
-      {
-        "code": "8150",
-        "name": "南茂",
-        "buySell": 2.0,
-        "amount": 0
-      },
-      {
-        "code": "5522",
-        "name": "遠雄",
-        "buySell": 2.0,
-        "amount": 0
-      },
-      {
-        "code": "8210",
-        "name": "勤誠",
-        "buySell": 2.0,
-        "amount": 0
-      },
-      {
-        "code": "2637",
-        "name": "慧洋-KY",
-        "buySell": 2.0,
-        "amount": 0
-      },
-      {
-        "code": "2206",
-        "name": "三陽工業",
-        "buySell": 2.0,
+        "code": "6579",
+        "name": "研揚",
+        "buySell": 1.0,
         "amount": 0
       },
       {
@@ -798,453 +744,381 @@
         "amount": 0
       },
       {
-        "code": "2329",
-        "name": "華泰",
+        "code": "2354",
+        "name": "鴻準",
         "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "2362",
-        "name": "藍天",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "2421",
-        "name": "建準",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "2504",
-        "name": "國產",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "8131",
-        "name": "福懋科",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "6789",
-        "name": "采鈺",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "6257",
-        "name": "矽格",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "6449",
-        "name": "鈺邦",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "6115",
-        "name": "鎰勝",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "8114",
-        "name": "振樺電",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "1773",
-        "name": "勝一",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "5515",
-        "name": "建國",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "2493",
-        "name": "揚博",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "9917",
-        "name": "中保科",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "4585",
-        "name": "達明",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "8163",
-        "name": "達方",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "2374",
-        "name": "佳能",
-        "buySell": 1.0,
-        "amount": 0
-      },
-      {
-        "code": "6515",
-        "name": "穎崴",
-        "buySell": 0.91,
-        "amount": 0
-      },
-      {
-        "code": "7610",
-        "name": "聯友金屬-創",
-        "buySell": -0.7,
-        "amount": 0
-      },
-      {
-        "code": "6949",
-        "name": "沛爾*-創",
-        "buySell": -0.94,
-        "amount": 0
-      },
-      {
-        "code": "1504",
-        "name": "東元",
-        "buySell": -2.0,
         "amount": 0
       },
       {
         "code": "2498",
         "name": "宏達電",
+        "buySell": 1.0,
+        "amount": 0
+      },
+      {
+        "code": "1582",
+        "name": "信錦",
+        "buySell": 1.0,
+        "amount": 0
+      },
+      {
+        "code": "4906",
+        "name": "正文",
+        "buySell": 1.0,
+        "amount": 0
+      },
+      {
+        "code": "5222",
+        "name": "全訊",
+        "buySell": -1.0,
+        "amount": 0
+      },
+      {
+        "code": "2634",
+        "name": "漢翔",
         "buySell": -3.0,
         "amount": 0
       },
       {
-        "code": "2441",
-        "name": "超豐",
-        "buySell": -3.0,
-        "amount": 0
-      },
-      {
-        "code": "7769",
-        "name": "鴻勁",
-        "buySell": -7.85,
-        "amount": 0
-      },
-      {
-        "code": "3023",
-        "name": "信邦",
-        "buySell": -15.0,
+        "code": "2489",
+        "name": "瑞軒",
+        "buySell": -5.4,
         "amount": 0
       },
       {
         "code": "7722",
         "name": "LINEPAY",
-        "buySell": -16.0,
+        "buySell": -9.0,
         "amount": 0
       },
       {
-        "code": "6278",
-        "name": "台表科",
-        "buySell": -18.0,
-        "amount": 0
-      },
-      {
-        "code": "6670",
-        "name": "復盛應用",
-        "buySell": -20.0,
+        "code": "3443",
+        "name": "創意",
+        "buySell": -11.15,
         "amount": 0
       },
       {
         "code": "3014",
         "name": "聯陽",
-        "buySell": -39.0,
+        "buySell": -21.3,
+        "amount": 0
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "buySell": -24.54,
+        "amount": 0
+      },
+      {
+        "code": "2059",
+        "name": "川湖",
+        "buySell": -25.64,
+        "amount": 0
+      },
+      {
+        "code": "2360",
+        "name": "致茂",
+        "buySell": -25.9,
+        "amount": 0
+      },
+      {
+        "code": "2368",
+        "name": "金像電",
+        "buySell": -29.93,
+        "amount": 0
+      },
+      {
+        "code": "2385",
+        "name": "群光",
+        "buySell": -34.5,
+        "amount": 0
+      },
+      {
+        "code": "6196",
+        "name": "帆宣",
+        "buySell": -36.0,
+        "amount": 0
+      },
+      {
+        "code": "1590",
+        "name": "亞德客-KY",
+        "buySell": -37.0,
+        "amount": 0
+      },
+      {
+        "code": "3008",
+        "name": "大立光",
+        "buySell": -39.91,
         "amount": 0
       },
       {
         "code": "4961",
         "name": "天鈺",
-        "buySell": -46.0,
+        "buySell": -55.0,
         "amount": 0
       },
       {
-        "code": "2404",
-        "name": "漢唐",
-        "buySell": -57.7,
+        "code": "6670",
+        "name": "復盛應用",
+        "buySell": -64.0,
         "amount": 0
       },
       {
-        "code": "1560",
-        "name": "中砂",
-        "buySell": -60.0,
+        "code": "1215",
+        "name": "卜蜂",
+        "buySell": -69.0,
         "amount": 0
       },
       {
-        "code": "2383",
-        "name": "台光電",
-        "buySell": -79.2,
+        "code": "1736",
+        "name": "喬山",
+        "buySell": -70.0,
         "amount": 0
       },
       {
-        "code": "6757",
-        "name": "台灣虎航",
+        "code": "4967",
+        "name": "十銓",
+        "buySell": -79.0,
+        "amount": 0
+      },
+      {
+        "code": "7795",
+        "name": "長廣",
         "buySell": -80.0,
         "amount": 0
       },
       {
         "code": "6409",
         "name": "旭隼",
-        "buySell": -82.4,
+        "buySell": -81.0,
         "amount": 0
       },
       {
-        "code": "2454",
-        "name": "聯發科",
-        "buySell": -90.43,
+        "code": "8996",
+        "name": "高力",
+        "buySell": -113.96,
         "amount": 0
       },
       {
-        "code": "3017",
-        "name": "奇鋐",
-        "buySell": -95.14,
+        "code": "1560",
+        "name": "中砂",
+        "buySell": -127.76,
         "amount": 0
       },
       {
-        "code": "3443",
-        "name": "創意",
-        "buySell": -96.71,
+        "code": "2006",
+        "name": "東和鋼鐵",
+        "buySell": -154.0,
         "amount": 0
       },
       {
-        "code": "2344",
-        "name": "華邦電",
-        "buySell": -107.75,
-        "amount": 0
-      },
-      {
-        "code": "4938",
-        "name": "和碩",
-        "buySell": -113.0,
-        "amount": 0
-      },
-      {
-        "code": "2645",
-        "name": "長榮航太",
-        "buySell": -115.0,
-        "amount": 0
-      },
-      {
-        "code": "3167",
-        "name": "大量",
-        "buySell": -116.0,
-        "amount": 0
-      },
-      {
-        "code": "6442",
-        "name": "光聖",
-        "buySell": -123.0,
-        "amount": 0
-      },
-      {
-        "code": "3034",
-        "name": "聯詠",
-        "buySell": -130.58,
-        "amount": 0
-      },
-      {
-        "code": "3406",
-        "name": "玉晶光",
-        "buySell": -136.0,
-        "amount": 0
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "buySell": -137.6,
-        "amount": 0
-      },
-      {
-        "code": "2385",
-        "name": "群光",
-        "buySell": -157.25,
-        "amount": 0
-      },
-      {
-        "code": "1513",
-        "name": "中興電",
-        "buySell": -188.0,
-        "amount": 0
-      },
-      {
-        "code": "3044",
-        "name": "健鼎",
-        "buySell": -202.0,
-        "amount": 0
-      },
-      {
-        "code": "1503",
-        "name": "士電",
-        "buySell": -207.0,
-        "amount": 0
-      },
-      {
-        "code": "5434",
-        "name": "崇越",
-        "buySell": -236.0,
-        "amount": 0
-      },
-      {
-        "code": "6805",
-        "name": "富世達",
-        "buySell": -241.2,
-        "amount": 0
-      },
-      {
-        "code": "1215",
-        "name": "卜蜂",
-        "buySell": -282.0,
-        "amount": 0
-      },
-      {
-        "code": "00878",
-        "name": "國泰永續高股息",
-        "buySell": -300.0,
-        "amount": 0
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "buySell": -314.35,
-        "amount": 0
-      },
-      {
-        "code": "00752",
-        "name": "中信中國50",
-        "buySell": -500.0,
-        "amount": 0
-      },
-      {
-        "code": "3189",
-        "name": "景碩",
-        "buySell": -520.0,
-        "amount": 0
-      },
-      {
-        "code": "2458",
-        "name": "義隆",
-        "buySell": -530.0,
-        "amount": 0
-      },
-      {
-        "code": "9904",
-        "name": "寶成",
-        "buySell": -569.0,
-        "amount": 0
-      },
-      {
-        "code": "2353",
-        "name": "宏碁",
-        "buySell": -600.7,
-        "amount": 0
-      },
-      {
-        "code": "3665",
-        "name": "貿聯-KY",
-        "buySell": -665.52,
-        "amount": 0
-      },
-      {
-        "code": "2850",
-        "name": "新產",
-        "buySell": -728.0,
+        "code": "2455",
+        "name": "全新",
+        "buySell": -172.0,
         "amount": 0
       },
       {
         "code": "8046",
         "name": "南電",
-        "buySell": -761.35,
+        "buySell": -189.25,
         "amount": 0
       },
       {
-        "code": "6239",
-        "name": "力成",
-        "buySell": -788.75,
+        "code": "1503",
+        "name": "士電",
+        "buySell": -206.0,
         "amount": 0
       },
       {
-        "code": "6715",
-        "name": "嘉基",
-        "buySell": -867.0,
+        "code": "1513",
+        "name": "中興電",
+        "buySell": -214.21,
         "amount": 0
       },
       {
-        "code": "2912",
-        "name": "統一超",
-        "buySell": -892.0,
+        "code": "3034",
+        "name": "聯詠",
+        "buySell": -244.3,
         "amount": 0
       },
       {
-        "code": "2015",
-        "name": "豐興",
-        "buySell": -894.0,
+        "code": "3044",
+        "name": "健鼎",
+        "buySell": -245.0,
         "amount": 0
       },
       {
-        "code": "1102",
-        "name": "亞泥",
-        "buySell": -996.15,
+        "code": "5434",
+        "name": "崇越",
+        "buySell": -248.0,
         "amount": 0
       },
       {
-        "code": "2211",
-        "name": "長榮鋼",
-        "buySell": -1042.0,
+        "code": "6805",
+        "name": "富世達",
+        "buySell": -283.0,
         "amount": 0
       },
       {
-        "code": "2474",
-        "name": "可成",
-        "buySell": -1048.0,
+        "code": "3017",
+        "name": "奇鋐",
+        "buySell": -307.66,
         "amount": 0
       },
       {
         "code": "2357",
         "name": "華碩",
-        "buySell": -1077.17,
+        "buySell": -330.09,
         "amount": 0
       },
       {
-        "code": "2356",
-        "name": "英業達",
-        "buySell": -1238.33,
+        "code": "7769",
+        "name": "鴻勁",
+        "buySell": -333.73,
         "amount": 0
       },
       {
-        "code": "3026",
-        "name": "禾伸堂",
-        "buySell": -1265.0,
+        "code": "8150",
+        "name": "南茂",
+        "buySell": -336.0,
         "amount": 0
       },
       {
-        "code": "2368",
-        "name": "金像電",
-        "buySell": -1276.98,
+        "code": "2454",
+        "name": "聯發科",
+        "buySell": -357.7,
         "amount": 0
       },
       {
-        "code": "2603",
-        "name": "長榮",
-        "buySell": -1402.16,
+        "code": "6715",
+        "name": "嘉基",
+        "buySell": -369.0,
+        "amount": 0
+      },
+      {
+        "code": "2327",
+        "name": "國巨*",
+        "buySell": -373.3,
+        "amount": 0
+      },
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "buySell": -436.45,
+        "amount": 0
+      },
+      {
+        "code": "3167",
+        "name": "大量",
+        "buySell": -450.0,
+        "amount": 0
+      },
+      {
+        "code": "6278",
+        "name": "台表科",
+        "buySell": -484.0,
+        "amount": 0
+      },
+      {
+        "code": "2458",
+        "name": "義隆",
+        "buySell": -533.0,
+        "amount": 0
+      },
+      {
+        "code": "2850",
+        "name": "新產",
+        "buySell": -582.0,
+        "amount": 0
+      },
+      {
+        "code": "8021",
+        "name": "尖點",
+        "buySell": -601.0,
+        "amount": 0
+      },
+      {
+        "code": "2474",
+        "name": "可成",
+        "buySell": -606.0,
+        "amount": 0
+      },
+      {
+        "code": "2015",
+        "name": "豐興",
+        "buySell": -669.0,
+        "amount": 0
+      },
+      {
+        "code": "4938",
+        "name": "和碩",
+        "buySell": -675.0,
+        "amount": 0
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "buySell": -749.13,
+        "amount": 0
+      },
+      {
+        "code": "2353",
+        "name": "宏碁",
+        "buySell": -802.0,
+        "amount": 0
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "buySell": -812.0,
+        "amount": 0
+      },
+      {
+        "code": "9904",
+        "name": "寶成",
+        "buySell": -856.65,
+        "amount": 0
+      },
+      {
+        "code": "2885",
+        "name": "元大金",
+        "buySell": -878.0,
+        "amount": 0
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "buySell": -884.0,
+        "amount": 0
+      },
+      {
+        "code": "6239",
+        "name": "力成",
+        "buySell": -896.0,
+        "amount": 0
+      },
+      {
+        "code": "2912",
+        "name": "統一超",
+        "buySell": -899.47,
+        "amount": 0
+      },
+      {
+        "code": "2211",
+        "name": "長榮鋼",
+        "buySell": -1044.0,
+        "amount": 0
+      },
+      {
+        "code": "1102",
+        "name": "亞泥",
+        "buySell": -1321.75,
+        "amount": 0
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "buySell": -1454.49,
         "amount": 0
       },
       {
@@ -1254,188 +1128,182 @@
         "amount": 0
       },
       {
-        "code": "8021",
-        "name": "尖點",
-        "buySell": -1534.22,
-        "amount": 0
-      },
-      {
-        "code": "2324",
-        "name": "仁寶",
-        "buySell": -1984.48,
-        "amount": 0
-      },
-      {
-        "code": "2379",
-        "name": "瑞昱",
-        "buySell": -2620.0,
-        "amount": 0
-      },
-      {
-        "code": "5876",
-        "name": "上海商銀",
-        "buySell": -2914.0,
-        "amount": 0
-      },
-      {
-        "code": "4904",
-        "name": "遠傳",
-        "buySell": -3010.37,
-        "amount": 0
-      },
-      {
-        "code": "2903",
-        "name": "遠百",
-        "buySell": -3159.0,
-        "amount": 0
-      },
-      {
-        "code": "4958",
-        "name": "臻鼎-KY",
-        "buySell": -3257.78,
-        "amount": 0
-      },
-      {
-        "code": "3045",
-        "name": "台灣大",
-        "buySell": -3258.18,
+        "code": "2356",
+        "name": "英業達",
+        "buySell": -1547.0,
         "amount": 0
       },
       {
         "code": "2633",
         "name": "台灣高鐵",
-        "buySell": -3336.0,
+        "buySell": -2202.0,
         "amount": 0
       },
       {
-        "code": "2313",
-        "name": "華通",
-        "buySell": -3467.18,
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "buySell": -2251.59,
+        "amount": 0
+      },
+      {
+        "code": "2324",
+        "name": "仁寶",
+        "buySell": -2279.0,
         "amount": 0
       },
       {
         "code": "3711",
         "name": "日月光投控",
-        "buySell": -3598.33,
+        "buySell": -2356.38,
         "amount": 0
       },
       {
-        "code": "4763",
-        "name": "材料*-KY",
-        "buySell": -4082.0,
+        "code": "4904",
+        "name": "遠傳",
+        "buySell": -2507.71,
         "amount": 0
       },
       {
-        "code": "4915",
-        "name": "致伸",
-        "buySell": -4529.0,
+        "code": "3037",
+        "name": "欣興",
+        "buySell": -2730.0,
+        "amount": 0
+      },
+      {
+        "code": "5876",
+        "name": "上海商銀",
+        "buySell": -2833.0,
+        "amount": 0
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "buySell": -2931.74,
+        "amount": 0
+      },
+      {
+        "code": "2903",
+        "name": "遠百",
+        "buySell": -3152.0,
         "amount": 0
       },
       {
         "code": "1216",
         "name": "統一",
-        "buySell": -4793.1,
+        "buySell": -3723.26,
         "amount": 0
       },
       {
-        "code": "2883",
-        "name": "凱基金",
-        "buySell": -7293.06,
+        "code": "4763",
+        "name": "材料*-KY",
+        "buySell": -4080.0,
         "amount": 0
       },
       {
-        "code": "2881",
-        "name": "富邦金",
-        "buySell": -8495.04,
-        "amount": 0
-      },
-      {
-        "code": "1402",
-        "name": "遠東新",
-        "buySell": -8688.39,
-        "amount": 0
-      },
-      {
-        "code": "2801",
-        "name": "彰銀",
-        "buySell": -10462.0,
+        "code": "4915",
+        "name": "致伸",
+        "buySell": -4820.0,
         "amount": 0
       },
       {
         "code": "2892",
         "name": "第一金",
-        "buySell": -10958.47,
+        "buySell": -5070.6,
+        "amount": 0
+      },
+      {
+        "code": "1402",
+        "name": "遠東新",
+        "buySell": -6548.0,
+        "amount": 0
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "buySell": -7427.47,
+        "amount": 0
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "buySell": -8584.55,
+        "amount": 0
+      },
+      {
+        "code": "2801",
+        "name": "彰銀",
+        "buySell": -8835.2,
         "amount": 0
       },
       {
         "code": "2845",
         "name": "遠東銀",
-        "buySell": -13419.0,
-        "amount": 0
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "buySell": -13796.57,
-        "amount": 0
-      },
-      {
-        "code": "2105",
-        "name": "正新",
-        "buySell": -14818.0,
+        "buySell": -10738.0,
         "amount": 0
       },
       {
         "code": "2887",
         "name": "台新新光金",
-        "buySell": -17409.83,
+        "buySell": -10788.1,
         "amount": 0
       },
       {
-        "code": "2618",
-        "name": "長榮航",
-        "buySell": -24333.0,
+        "code": "2884",
+        "name": "玉山金",
+        "buySell": -12933.48,
+        "amount": 0
+      },
+      {
+        "code": "2105",
+        "name": "正新",
+        "buySell": -23296.4,
         "amount": 0
       },
       {
         "code": "1303",
         "name": "南亞",
-        "buySell": -28485.0,
+        "buySell": -23736.31,
+        "amount": 0
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "buySell": -29382.15,
         "amount": 0
       },
       {
         "code": "2890",
         "name": "永豐金",
-        "buySell": -42331.45,
+        "buySell": -38852.5,
         "amount": 0
       },
       {
         "code": "2886",
         "name": "兆豐金",
-        "buySell": -110023.8,
+        "buySell": -107450.04,
         "amount": 0
       },
       {
         "code": "2891",
         "name": "中信金",
-        "buySell": -127973.16,
+        "buySell": -142946.48,
         "amount": 0
       },
       {
         "code": "2880",
         "name": "華南金",
-        "buySell": -145481.76,
+        "buySell": -143524.47,
         "amount": 0
       }
     ]
   },
   "threeInstitutions": [
     {
-      "date": "2026-12-21",
-      "foreign": 616821.47,
-      "investmentTrust": -381574.22,
-      "dealer": 119845.0,
-      "total": 355092.25
+      "date": "2026-12-22",
+      "foreign": 167056.96,
+      "investmentTrust": -406208.03,
+      "dealer": -576192.9,
+      "total": -815343.97
     }
   ],
   "activeEtfFlows": [],
